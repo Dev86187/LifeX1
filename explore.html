@@ -1,0 +1,3141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore - LifeX</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a class="logo" href="index.html">Life<span>X</span></a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explore.html">Explore</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a class="btn lime" id="loginBtn" href="login.html">Login</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="find">
+            <h1>Explore places</h1>
+            <p>Browse all 258 places by city or by activity.</p>
+            <br>
+            <div class="box">
+                <input type="text" id="search" placeholder="Search by name, area or city" onkeyup="searchPlaces()">
+                <p class="note" id="count">Type a name, an area or a city, for example Zirakpur.</p>
+                <ul class="pills" id="results">
+                    <li class="place"><a href="venue.html#chd-052">72 Mad Street - Zirakpur (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-163">Aayush Cafe &amp; Pool Gaming Zone - Laxmi Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-040">Abhay Game Centre - Burari (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-040">Adda Arenas TS x District Play - Mohali (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-148">Alpha Cue – Snooker Club - Kalkaji (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-010">Ama Zone Point - Connaught Place (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-131">Anteiku Pool and Snooker - Mehrauli (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-035">Arcade Gaming Lounge - Kamla Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-069">Aroplay - Snooker, Pool &amp; Cafe - Ashok Vihar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-015">Artisan art and craft classes - Sector 28 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-064">Ashiana Gaming Centre - Sector 12-A (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-047">Aura Pottery - Nayagaon &amp; New Chandigarh (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-038">Bad Shot Snooker Club - Burari (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-042">Bamboo cafe snooker center - Narela (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-161">Battle Arena Gaming lalita park laxmi nagar - Laxmi Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-058">Battledore Badminton Academy - Zirakpur (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-010">BERRY POTTER-21 - Sector 21 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-176">Bharat Billiards Club - Vivek Vihar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-068">Bharat Sports Club - Panchkula (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-138">Big Shot Pool &amp; Snooker Parlour - Greater Kailash (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-129">BILLIARD&#x27;S ARENA 2.0 - Malviya Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-103">Blaaze – Pacific Mall Tagore Garden - Tagore Garden (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-116">Black Pot snooker - Najafgarh (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-120">BoulderBox - Vasant Kunj (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-170">Bowling Alley - Mayur Vihar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-085">Buddies Snooker &amp; Pool - Janakpuri (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-065">Bunny Kicks - Panchkula (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-073">BZURKK!! Gaming Arcade and Golf Simulator - Punjabi Bagh (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-002">Cafe Hawkers - Connaught Place (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-027">Casa Club - Across Chandigarh (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-039">Chai &amp; Cues (Snooker club) - Sector 118 (TDI City) (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-019">Chandigarh 38 Cue Club - Sector 38 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-006">Chandigarh Architecture Museum - Sector 10 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-012">Chandigarh Billiards - Sector 22 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-006">Charkha Museum - Connaught Place (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-137">Cheerbox GK2 - Greater Kailash (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-060">Chhatbir Zoo (Mahendra Chaudhary Zoological Park) - Chhatbir (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-183">Chilla Sports Complex – DDA - Chilla (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-143">ClayGrounds Arena x District Play | Lajpat Nagar - Lajpat Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-156">ClayGrounds x District Play | DefCol - Defence Colony (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-013">Claymor Studio - Sector 26 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-152">Climb Central Delhi - Aya Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-067">Club Ivy Box Cricket and Pickleball - Panchkula (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-038">Club Skyshot - Sector 74A (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-081">Clubhouse - Paschim Vihar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-032">CodeBreak 60 - Kamla Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-030">Court&amp;Co. - Across Chandigarh (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-014">Courtside | Karol Bagh - Karol Bagh (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-151">Cue &amp; Cafe - Snooker &amp; Pool Club - Badarpur (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-030">Cue Club - Model Town (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-023">Cue N Crown - Daryaganj (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-186">Cue Zone - Yamuna Vihar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-078">Cue&amp;Ctrl - Rajouri Garden (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-037">Cueotic Snooker Center - Burari (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-117">Cuewix - Najafgarh (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-104">Dave &amp; Buster&#x27;s Delhi - Tagore Garden (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-023">Deepakriti Institute of Creative Arts - Sector 44 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-181">Delhi snooker club - Shahdara (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-092">Dev Gaming Zone - Uttam Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-063">Dr. Kamal&#x27;s Snook and Bhook - Sector 11 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-109">Dwarka Sports Complex – DDA - Dwarka (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-169">E-O-D Adventure Park - Mayur Vihar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-088">Entertainment Anytime- Snooker, 8 Ball Pool &amp; Food - Tilak Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-172">EOD Adventure Park - Mayur Vihar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-050">Fundoo Game Zone - Rohini (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-044">Gaden Snooker - Timarpur (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-048">Game District - Rohini (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-012">Game heaven - Karol Bagh (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-047">Game Place - Rohini (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-025">Gamevault gaming zone - Chandni Chowk (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-067">GAMEVERSE Shalimar Bagh - Shalimar Bagh (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-041">GameZone Narela - Narela (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-015">Gaming Adda - Paharganj (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-173">Gaming Arcade - Patparganj (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-077">GAMING ARCADE BY DDG - Rajouri Garden (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-139">Gaming City - Lajpat Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-145">Gaming Mania - Kalkaji (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-018">Gaming Universe - Rajinder Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-185">Gammer Hub - Seelampur (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-079">Garrison Snooker &amp; Pool Lounge - Paschim Vihar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-108">Glitch Gafe (Gaming Cafe) - Dwarka (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-134">GLORY GAMING - Chhatarpur (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-171">Golden Cue - Mayur Vihar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-133">Got balls - Snooker &amp; Pool - Chhatarpur (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-005">Government Museum and Art Gallery - Sector 10 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-164">Hard Balls Pool &amp; Snooker Lounge - Laxmi Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-095">Hari Nagar Sports Complex – DDA - Hari Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-032">High Class VR - Phase 5 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-048">HopUp Chandigarh - Singhpura (Expressway) (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-046">Hot Shots Paintball - Nayagaon &amp; New Chandigarh (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-045">House of Boards - Kingsway Camp (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-070">House Of Giggles - Indoor Playarea and Birthday Party - Ashok Vihar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-179">Hungry Gamerzz - Shahdara (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-130">Infinite Gaming Café - Malviya Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-184">infinity 8 Gaming zone - Seelampur (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-165">Infusion Cafe &amp; Gaming Restaurant - Laxmi Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-111">JDD POOL &amp; SNOOKER ACADEMY - Palam (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-096">JS Gaming Zone - Nangloi (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-001">Kenangan Coffee - Connaught Place (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-007">Khadi Museum - Connaught Place (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-026">Khass Gaming Zone/Cafe - Chandni Chowk (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-043">King&#x27;s Club - Narela (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-013">KnockOut Gaming Lounge - Karol Bagh (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-097">Krish Billiard - Nangloi (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-002">Lake Sports Complex - Sector 1 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-168">Lan Shack Gaming Café - Nirman Vihar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-033">Laser Fighting Zone - Kamla Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-125">Lazer Crazer Delhi - Hauz Khas (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-009">Le Corbusier Centre - Sector 19 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-029">Legacy Matters Pickleball - Across Chandigarh (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-017">LXG (League of Extraordinary Gamers) - Sector 36 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-019">M Snooker &amp; Pool Lounge - Rajinder Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-011">M.arya Snooker Hub - Karol Bagh (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-017">Maasa Production Pvt. Ltd. - Paharganj (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-071">Major Dhyan Chand Sports Complex – DDA - Ashok Vihar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-106">Masti Zone - Dwarka (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-042">Masti Zone - Amayra Emporio - Kharar (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-008">Metro Museum - Connaught Place (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-089">Middle pocket - Tilak Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-056">Ministry of Sports - Zirakpur (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-045">MJ Sports Arena - Kharar (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-034">Mohali Golf Range - Sector 65 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-070">Morni Hills - Morni Hills (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-026">Munay - Pottery Studio - Industrial Area Phase 1 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-005">Museum of Illusions - Connaught Place (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-003">Mystery Rooms - Connaught Place (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-016">Mystery Rooms Chandigarh - Sector 35 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-074">Mystery Rooms Punjabi Bagh, Delhi - OFFICIAL Escape Rooms - Punjabi Bagh (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-008">National Gallery of Portraits - Sector 17 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-007">Natural History Museum - Sector 10 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-159">Netaji Subhash Sports Complex – DDA - Jasola (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-022">Next Level Gaming Zone - Daryaganj (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-029">Next Level Gaming Zone - Sadar Bazaar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-036">Nexus Gaming - Mukherjee Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-135">Nodwin Gaming Arena - Chhatarpur (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-046">Nostalgia Cafe - Vijay Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-034">NxGT Gaming Lounge - Kamla Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-068">Oxzypool &amp; Snooker Centre - Shalimar Bagh (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-098">Pandit Billiards Co - Nangloi (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-041">Parvaaaz Sports - Mohali (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-082">Paschim Vihar Sports Complex – DDA - Paschim Vihar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-124">Pick A Ball | Saket - Saket (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-031">Pickle Valley - Across Chandigarh (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-024">Pickleyard Club - Sector 44 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-021">PIXEL PIT Gaming zone - Patel Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-066">Play and Plate | Gaming Arena - Shalimar Bagh (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-056">Play Haus – Adventure Island Rohini - Rohini (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-062">Play Ink — Tattoo Studio &amp; Board Game Café - Pitampura (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-058">PlayAll AHS Rohini - Rohini (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-065">PlayAll APS Pitampura - Pitampura (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-110">PlayAll DIS Dwarka - Dwarka (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-031">PlayAll GTB Model Town - Model Town (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-059">PlayAll MAPS Rohini 18 - Rohini (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-155">PlayAll South Ex-1 - South Extension (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-132">Player&#x27;s Club - Chhatarpur (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-142">PLAYHAUZ - Lajpat Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-115">Playroom Café - Najafgarh (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-009">Playstation by mohit - Connaught Place (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-100">POCKETS Pool &amp; Snooker - Nangloi (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-101">POOL OWL - Mundka (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-028">Project Play Chandigarh - Across Chandigarh (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-016">Q balls - Paharganj (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-158">RallyGully | East of Kailash - East of Kailash (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-157">RallyGully | Panchsheel Enclave - Panchsheel Enclave (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-057">RallyGully | The Social Court - Zirakpur (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-020">RampUp Gaming Café - Patel Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-174">RaZZ Gaming Studio - Patparganj (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-027">Red Balls Reloaded (Snooker Academy) - Chandni Chowk (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-114">Respawn Gaming Café - Najafgarh (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-003">Rock Garden of Chandigarh - Sector 1 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-057">Rohini Sports Complex – DDA - Rohini (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-175">Rolling Stones the Snooker Hub - Patparganj (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-144">Rope Course India - Green Park (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-014">Royal Cue Club Pool &amp; Snooker - Sector 28 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-128">Royal Snooker Pool Point - Malviya Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-147">Sahil Snooker Club - Kalkaji (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-123">Saket Sports Complex – DDA - Saket (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-020">Sector 38 (West) Sports Complex - Sector 38 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-022">Sector 43 Sports Complex - Sector 43 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-004">Sector 7 Playground / Sports Complex - Sector 7 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-037">Shemrock Sports Arena - Sector 69 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-136">Shootout Zone - Chhatarpur (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-099">Sikka And Smash Gaming Arcade - Nangloi (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-160">SINGLE SHOT BOWLING BAR &amp; KITCHEN - Laxmi Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-154">Siri Fort Sports Complex – DDA - Siri Fort (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-166">SIX POT SNOOKER ACADEMY - Laxmi Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-049">Sky Gamer - Rohini (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-167">SKY GAMER (V3S MALL) - Nirman Vihar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-177">SKY GAMER - CBD Shahdara - Shahdara (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-086">SkyJumper Amusement Park - Janakpuri (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-043">SkyJumper Amusement Park - Mohali - Kharar (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-054">SkyJumper Trampoline &amp; Amusement Park - Rohini (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-051">SkyJumper Trampoline Park - Chandigarh - Oxford Street (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-107">Smaaash Dwarka - Dwarka (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-039">Smash snooker club and cafe - Burari (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-062">Sniper Spot Pool Snooker - Sector 7 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-087">SNOOK Time - The snooker center - Vikaspuri (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-093">Snookaddict snooker - Hari Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-052">Snooker ADDA &amp; Gaming Zone - Rohini (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-146">Snooker Arena - Kalkaji (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-091">SNOOKER BOSS - Uttam Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-090">Snooker Club 147 - Uttam Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-051">SnookerWala - Rohini (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-084">Snookin Café - Janakpuri (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-141">snookupp - Lajpat Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-036">SPADA Arenas - Sector 69 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-021">Sports Complex Sector 42 - Sector 42 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-033">Sports Complex, Phase 7 - Phase 7 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-094">Star Gaming - Hari Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-063">Stopshot Snooker &amp; Café - Pitampura (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-018">Strokes &amp; Verses Studio By Balpreet - Sector 37 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-028">Studio Pottery classes By Anisha Gupta Jain - Civil Lines (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-001">Sukhna Lake Boating - Sector 1 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-061">Tau Devi Lal Stadium and Sports Complex - Sector 3 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-149">TBR – The Ball Room - Kalkaji (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-080">THE ALPHA CUE - Paschim Vihar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-011">The Art Studio by Nikhar Bansal - Sector 21 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-069">The Bani Club - Panchkula (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-180">The billiards - Shahdara (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-053">The Break Zone - Rohini (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-035">The Dugout Arena - Mohali - Sector 67 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#chd-054">The Dugout Arena - Zirakpur - Zirakpur (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-060">The Game Palacio - Pitampura (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-025">The Game Palacio - Industrial Area Phase 1 (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-162">The Gaming Lounge - Laxmi Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-055">The Grand Turf Zirakpur - Zirakpur (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-004">The Hidden Hour Delhi (Connaught Place) - Mystery Escape Rooms - Connaught Place (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-126">The Hidden Hour Delhi (Hauz Khas Village) - Mystery Escape Rooms - Hauz Khas (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-122">The Neon Cafe &amp; Bowl - Saket (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-072">The Pool Adda - Sultanpuri (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-112">The Pool Hub Gaming - Palam (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-113">The Spot (Snooker &amp; Pool Center) - Palam (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-059">Tiki Taka Arena - Zirakpur (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-118">Timezone Ambience Mall - Vasant Kunj - Vasant Kunj (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-050">Timezone Dhillon Plaza Zirakpur - Singhpura (Expressway) (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-105">Timezone Vegas Mall Delhi - Dwarka (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-102">Timezone – Pacific Mall Tagore Garden - Tagore Garden (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-061">Timezone — Unity One Elegante Mall - Pitampura (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-066">TopSpin Club - Panchkula (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-024">Trick Shot Snooker &amp; Cafe - Daryaganj (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-119">Tumble House Duplo - Vasant Kunj (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-053">Turfsquad Sports Arena TS x District Play - Zirakpur (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-140">UNDERGROUND VAULT (The Gaming Arena) - Lajpat Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-150">Used Snooker Pool Table India - Badarpur (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-121">Vasant Kunj Sports Complex – DDA - Vasant Kunj (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-055">Volcanic Entertainment – Virtual Island - Rohini (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-178">VR Gaming Zone - Shahdara (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-188">VRx Gaming Zone - Yamuna Vihar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-187">WIN &amp; CHILL GAME ZONE - Yamuna Vihar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-049">WOOP Chandigarh - Singhpura (Expressway) (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-127">WX Snooker Point - Malviya Nagar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-075">Xtreme By Tingaland - Punjabi Bagh (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#chd-044">Xtreme Warzone Paintball - Kharar (Tricity)</a></li>
+                    <li class="place"><a href="venue.html#del-182">Yamuna Sports Complex – DDA - Surajmal Vihar (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-064">YELLO Play Area - Pitampura (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-153">Yes Minister - Essex Farms (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-083">Zoreko - Janakpuri (Delhi)</a></li>
+                    <li class="place"><a href="venue.html#del-076">Zoreko - Rajouri Garden - Rajouri Garden (Delhi)</a></li>
+                </ul>
+            </div>
+            <h3>Find a place by first letter</h3>
+            <ul class="pills">
+                <li><a href="#az-A">A</a></li>
+                <li><a href="#az-B">B</a></li>
+                <li><a href="#az-C">C</a></li>
+                <li><a href="#az-D">D</a></li>
+                <li><a href="#az-E">E</a></li>
+                <li><a href="#az-F">F</a></li>
+                <li><a href="#az-G">G</a></li>
+                <li><a href="#az-H">H</a></li>
+                <li><a href="#az-I">I</a></li>
+                <li><a href="#az-J">J</a></li>
+                <li><a href="#az-K">K</a></li>
+                <li><a href="#az-L">L</a></li>
+                <li><a href="#az-M">M</a></li>
+                <li><a href="#az-N">N</a></li>
+                <li><a href="#az-O">O</a></li>
+                <li><a href="#az-P">P</a></li>
+                <li><a href="#az-Q">Q</a></li>
+                <li><a href="#az-R">R</a></li>
+                <li><a href="#az-S">S</a></li>
+                <li><a href="#az-T">T</a></li>
+                <li><a href="#az-U">U</a></li>
+                <li><a href="#az-V">V</a></li>
+                <li><a href="#az-W">W</a></li>
+                <li><a href="#az-X">X</a></li>
+                <li><a href="#az-Y">Y</a></li>
+                <li><a href="#az-Z">Z</a></li>
+                <li><a href="#az-0-9">0-9</a></li>
+            </ul>
+            <h3>Jump to</h3>
+            <ul class="pills">
+                <li><a href="#delhi">Delhi</a></li>
+                <li><a href="#tricity">Chandigarh Tricity</a></li>
+                <li><a href="#gaming">🎮 Gaming &amp; Arcade</a></li>
+                <li><a href="#sports">⚽ Sports</a></li>
+                <li><a href="#thrill">🔐 Thrill &amp; Puzzle</a></li>
+                <li><a href="#adventure">🧗 Adventure</a></li>
+                <li><a href="#art">🎨 Art &amp; Creative</a></li>
+                <li><a href="#interactive">🏛️ Interactive &amp; Experiences</a></li>
+            </ul>
+        </section>
+
+        <section id="delhi">
+            <h2>Delhi (188 places)</h2>
+            <p>Places in Delhi, grouped by zone.</p>
+            <h3 class="zone">Central &amp; Old Delhi</h3>
+            <div class="grid">
+            <a class="card" href="venue.html#del-001">
+                <img src="images/art.svg" alt="Art &amp; Creative">
+                <div>
+                    <h3>Kenangan Coffee</h3>
+                    <p>Connaught Place</p>
+                    <span class="tag">Art &amp; Creative</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-002">
+                <img src="images/art.svg" alt="Art &amp; Creative">
+                <div>
+                    <h3>Cafe Hawkers</h3>
+                    <p>Connaught Place</p>
+                    <span class="tag">Art &amp; Creative</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-003">
+                <img src="images/thrill.svg" alt="Thrill &amp; Puzzle">
+                <div>
+                    <h3>Mystery Rooms</h3>
+                    <p>Connaught Place</p>
+                    <span class="tag">Thrill &amp; Puzzle</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-004">
+                <img src="images/thrill.svg" alt="Thrill &amp; Puzzle">
+                <div>
+                    <h3>The Hidden Hour Delhi (Connaught Place) - Mystery Escape Rooms</h3>
+                    <p>Connaught Place</p>
+                    <span class="tag">Thrill &amp; Puzzle</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-005">
+                <img src="images/interactive.svg" alt="Interactive &amp; Experiences">
+                <div>
+                    <h3>Museum of Illusions</h3>
+                    <p>Connaught Place</p>
+                    <span class="tag">Interactive &amp; Experiences</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-006">
+                <img src="images/interactive.svg" alt="Interactive &amp; Experiences">
+                <div>
+                    <h3>Charkha Museum</h3>
+                    <p>Connaught Place</p>
+                    <span class="tag">Interactive &amp; Experiences</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-007">
+                <img src="images/interactive.svg" alt="Interactive &amp; Experiences">
+                <div>
+                    <h3>Khadi Museum</h3>
+                    <p>Connaught Place</p>
+                    <span class="tag">Interactive &amp; Experiences</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-008">
+                <img src="images/interactive.svg" alt="Interactive &amp; Experiences">
+                <div>
+                    <h3>Metro Museum</h3>
+                    <p>Connaught Place</p>
+                    <span class="tag">Interactive &amp; Experiences</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-009">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Playstation by mohit</h3>
+                    <p>Connaught Place</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-010">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Ama Zone Point</h3>
+                    <p>Connaught Place</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-011">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>M.arya Snooker Hub</h3>
+                    <p>Karol Bagh</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-012">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Game heaven</h3>
+                    <p>Karol Bagh</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-013">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>KnockOut Gaming Lounge</h3>
+                    <p>Karol Bagh</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-014">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Courtside | Karol Bagh</h3>
+                    <p>Karol Bagh</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-015">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Gaming Adda</h3>
+                    <p>Paharganj</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-016">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Q balls</h3>
+                    <p>Paharganj</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-017">
+                <img src="images/art.svg" alt="Art &amp; Creative">
+                <div>
+                    <h3>Maasa Production Pvt. Ltd.</h3>
+                    <p>Paharganj</p>
+                    <span class="tag">Art &amp; Creative</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-018">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Gaming Universe</h3>
+                    <p>Rajinder Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span> <span class="tag">Thrill &amp; Puzzle</span> <span class="tag">Interactive &amp; Experiences</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-019">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>M Snooker &amp; Pool Lounge</h3>
+                    <p>Rajinder Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-020">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>RampUp Gaming Café</h3>
+                    <p>Patel Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-021">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>PIXEL PIT Gaming zone</h3>
+                    <p>Patel Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-022">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Next Level Gaming Zone</h3>
+                    <p>Daryaganj</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-023">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Cue N Crown</h3>
+                    <p>Daryaganj</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-024">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Trick Shot Snooker &amp; Cafe</h3>
+                    <p>Daryaganj</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-025">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Gamevault gaming zone</h3>
+                    <p>Chandni Chowk</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-026">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Khass Gaming Zone/Cafe</h3>
+                    <p>Chandni Chowk</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-027">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Red Balls Reloaded (Snooker Academy)</h3>
+                    <p>Chandni Chowk</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-028">
+                <img src="images/art.svg" alt="Art &amp; Creative">
+                <div>
+                    <h3>Studio Pottery classes By Anisha Gupta Jain</h3>
+                    <p>Civil Lines</p>
+                    <span class="tag">Art &amp; Creative</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-029">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Next Level Gaming Zone</h3>
+                    <p>Sadar Bazaar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            </div>
+            <h3 class="zone">North Delhi</h3>
+            <div class="grid">
+            <a class="card" href="venue.html#del-030">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Cue Club</h3>
+                    <p>Model Town</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-031">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>PlayAll GTB Model Town</h3>
+                    <p>Model Town</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-032">
+                <img src="images/thrill.svg" alt="Thrill &amp; Puzzle">
+                <div>
+                    <h3>CodeBreak 60</h3>
+                    <p>Kamla Nagar</p>
+                    <span class="tag">Thrill &amp; Puzzle</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-033">
+                <img src="images/thrill.svg" alt="Thrill &amp; Puzzle">
+                <div>
+                    <h3>Laser Fighting Zone</h3>
+                    <p>Kamla Nagar</p>
+                    <span class="tag">Thrill &amp; Puzzle</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-034">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>NxGT Gaming Lounge</h3>
+                    <p>Kamla Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-035">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Arcade Gaming Lounge</h3>
+                    <p>Kamla Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-036">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Nexus Gaming</h3>
+                    <p>Mukherjee Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-037">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Cueotic Snooker Center</h3>
+                    <p>Burari</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-038">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Bad Shot Snooker Club</h3>
+                    <p>Burari</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-039">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Smash snooker club and cafe</h3>
+                    <p>Burari</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-040">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Abhay Game Centre</h3>
+                    <p>Burari</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-041">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>GameZone Narela</h3>
+                    <p>Narela</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-042">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Bamboo cafe snooker center</h3>
+                    <p>Narela</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-043">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>King&#x27;s Club</h3>
+                    <p>Narela</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-044">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Gaden Snooker</h3>
+                    <p>Timarpur</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-045">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>House of Boards</h3>
+                    <p>Kingsway Camp</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-046">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Nostalgia Cafe</h3>
+                    <p>Vijay Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-047">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Game Place</h3>
+                    <p>Rohini</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-048">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Game District</h3>
+                    <p>Rohini</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-049">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Sky Gamer</h3>
+                    <p>Rohini</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-050">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Fundoo Game Zone</h3>
+                    <p>Rohini</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-051">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>SnookerWala</h3>
+                    <p>Rohini</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-052">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Snooker ADDA &amp; Gaming Zone</h3>
+                    <p>Rohini</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-053">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>The Break Zone</h3>
+                    <p>Rohini</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-054">
+                <img src="images/thrill.svg" alt="Thrill &amp; Puzzle">
+                <div>
+                    <h3>SkyJumper Trampoline &amp; Amusement Park</h3>
+                    <p>Rohini</p>
+                    <span class="tag">Thrill &amp; Puzzle</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-055">
+                <img src="images/thrill.svg" alt="Thrill &amp; Puzzle">
+                <div>
+                    <h3>Volcanic Entertainment – Virtual Island</h3>
+                    <p>Rohini</p>
+                    <span class="tag">Thrill &amp; Puzzle</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-056">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Play Haus – Adventure Island Rohini</h3>
+                    <p>Rohini</p>
+                    <span class="tag">Sports</span> <span class="tag">Interactive &amp; Experiences</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-057">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Rohini Sports Complex – DDA</h3>
+                    <p>Rohini</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-058">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>PlayAll AHS Rohini</h3>
+                    <p>Rohini</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-059">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>PlayAll MAPS Rohini 18</h3>
+                    <p>Rohini</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            </div>
+            <h3 class="zone">North West Delhi</h3>
+            <div class="grid">
+            <a class="card" href="venue.html#del-060">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>The Game Palacio</h3>
+                    <p>Pitampura</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-061">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Timezone — Unity One Elegante Mall</h3>
+                    <p>Pitampura</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-062">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Play Ink — Tattoo Studio &amp; Board Game Café</h3>
+                    <p>Pitampura</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-063">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Stopshot Snooker &amp; Café</h3>
+                    <p>Pitampura</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-064">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>YELLO Play Area</h3>
+                    <p>Pitampura</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-065">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>PlayAll APS Pitampura</h3>
+                    <p>Pitampura</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-066">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Play and Plate | Gaming Arena</h3>
+                    <p>Shalimar Bagh</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-067">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>GAMEVERSE Shalimar Bagh</h3>
+                    <p>Shalimar Bagh</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-068">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Oxzypool &amp; Snooker Centre</h3>
+                    <p>Shalimar Bagh</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-069">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Aroplay - Snooker, Pool &amp; Cafe</h3>
+                    <p>Ashok Vihar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-070">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>House Of Giggles - Indoor Playarea and Birthday Party</h3>
+                    <p>Ashok Vihar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-071">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Major Dhyan Chand Sports Complex – DDA</h3>
+                    <p>Ashok Vihar</p>
+                    <span class="tag">Gaming &amp; Arcade</span> <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-072">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>The Pool Adda</h3>
+                    <p>Sultanpuri</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-073">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>BZURKK!! Gaming Arcade and Golf Simulator</h3>
+                    <p>Punjabi Bagh</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-074">
+                <img src="images/thrill.svg" alt="Thrill &amp; Puzzle">
+                <div>
+                    <h3>Mystery Rooms Punjabi Bagh, Delhi - OFFICIAL Escape Rooms</h3>
+                    <p>Punjabi Bagh</p>
+                    <span class="tag">Thrill &amp; Puzzle</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-075">
+                <img src="images/thrill.svg" alt="Thrill &amp; Puzzle">
+                <div>
+                    <h3>Xtreme By Tingaland</h3>
+                    <p>Punjabi Bagh</p>
+                    <span class="tag">Thrill &amp; Puzzle</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-076">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Zoreko - Rajouri Garden</h3>
+                    <p>Rajouri Garden</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-077">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>GAMING ARCADE BY DDG</h3>
+                    <p>Rajouri Garden</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-078">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Cue&amp;Ctrl</h3>
+                    <p>Rajouri Garden</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-079">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Garrison Snooker &amp; Pool Lounge</h3>
+                    <p>Paschim Vihar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-080">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>THE ALPHA CUE</h3>
+                    <p>Paschim Vihar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-081">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Clubhouse</h3>
+                    <p>Paschim Vihar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-082">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Paschim Vihar Sports Complex – DDA</h3>
+                    <p>Paschim Vihar</p>
+                    <span class="tag">Gaming &amp; Arcade</span> <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-083">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Zoreko</h3>
+                    <p>Janakpuri</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-084">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Snookin Café</h3>
+                    <p>Janakpuri</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-085">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Buddies Snooker &amp; Pool</h3>
+                    <p>Janakpuri</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-086">
+                <img src="images/thrill.svg" alt="Thrill &amp; Puzzle">
+                <div>
+                    <h3>SkyJumper Amusement Park</h3>
+                    <p>Janakpuri</p>
+                    <span class="tag">Thrill &amp; Puzzle</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-087">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>SNOOK Time - The snooker center</h3>
+                    <p>Vikaspuri</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-088">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Entertainment Anytime- Snooker, 8 Ball Pool &amp; Food</h3>
+                    <p>Tilak Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-089">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Middle pocket</h3>
+                    <p>Tilak Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-090">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Snooker Club 147</h3>
+                    <p>Uttam Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-091">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>SNOOKER BOSS</h3>
+                    <p>Uttam Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-092">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Dev Gaming Zone</h3>
+                    <p>Uttam Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-093">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Snookaddict snooker</h3>
+                    <p>Hari Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-094">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Star Gaming</h3>
+                    <p>Hari Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-095">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Hari Nagar Sports Complex – DDA</h3>
+                    <p>Hari Nagar</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-096">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>JS Gaming Zone</h3>
+                    <p>Nangloi</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-097">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Krish Billiard</h3>
+                    <p>Nangloi</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-098">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Pandit Billiards Co</h3>
+                    <p>Nangloi</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-099">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Sikka And Smash Gaming Arcade</h3>
+                    <p>Nangloi</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-100">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>POCKETS Pool &amp; Snooker</h3>
+                    <p>Nangloi</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-101">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>POOL OWL</h3>
+                    <p>Mundka</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            </div>
+            <h3 class="zone">West Delhi</h3>
+            <div class="grid">
+            <a class="card" href="venue.html#del-102">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Timezone – Pacific Mall Tagore Garden</h3>
+                    <p>Tagore Garden</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-103">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Blaaze – Pacific Mall Tagore Garden</h3>
+                    <p>Tagore Garden</p>
+                    <span class="tag">Gaming &amp; Arcade</span> <span class="tag">Adventure</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-104">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Dave &amp; Buster&#x27;s Delhi</h3>
+                    <p>Tagore Garden</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            </div>
+            <h3 class="zone">South West Delhi</h3>
+            <div class="grid">
+            <a class="card" href="venue.html#del-105">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Timezone Vegas Mall Delhi</h3>
+                    <p>Dwarka</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-106">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Masti Zone</h3>
+                    <p>Dwarka</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-107">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Smaaash Dwarka</h3>
+                    <p>Dwarka</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-108">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Glitch Gafe (Gaming Cafe)</h3>
+                    <p>Dwarka</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-109">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Dwarka Sports Complex – DDA</h3>
+                    <p>Dwarka</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-110">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>PlayAll DIS Dwarka</h3>
+                    <p>Dwarka</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-111">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>JDD POOL &amp; SNOOKER ACADEMY</h3>
+                    <p>Palam</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-112">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>The Pool Hub Gaming</h3>
+                    <p>Palam</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-113">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>The Spot (Snooker &amp; Pool Center)</h3>
+                    <p>Palam</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-114">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Respawn Gaming Café</h3>
+                    <p>Najafgarh</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-115">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Playroom Café</h3>
+                    <p>Najafgarh</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-116">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Black Pot snooker</h3>
+                    <p>Najafgarh</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-117">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Cuewix</h3>
+                    <p>Najafgarh</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            </div>
+            <h3 class="zone">South Delhi</h3>
+            <div class="grid">
+            <a class="card" href="venue.html#del-118">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Timezone Ambience Mall - Vasant Kunj</h3>
+                    <p>Vasant Kunj</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-119">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Tumble House Duplo</h3>
+                    <p>Vasant Kunj</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-120">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>BoulderBox</h3>
+                    <p>Vasant Kunj</p>
+                    <span class="tag">Sports</span> <span class="tag">Adventure</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-121">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Vasant Kunj Sports Complex – DDA</h3>
+                    <p>Vasant Kunj</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-122">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>The Neon Cafe &amp; Bowl</h3>
+                    <p>Saket</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-123">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Saket Sports Complex – DDA</h3>
+                    <p>Saket</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-124">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Pick A Ball | Saket</h3>
+                    <p>Saket</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-125">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Lazer Crazer Delhi</h3>
+                    <p>Hauz Khas</p>
+                    <span class="tag">Gaming &amp; Arcade</span> <span class="tag">Thrill &amp; Puzzle</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-126">
+                <img src="images/thrill.svg" alt="Thrill &amp; Puzzle">
+                <div>
+                    <h3>The Hidden Hour Delhi (Hauz Khas Village) - Mystery Escape Rooms</h3>
+                    <p>Hauz Khas</p>
+                    <span class="tag">Thrill &amp; Puzzle</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-127">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>WX Snooker Point</h3>
+                    <p>Malviya Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-128">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Royal Snooker Pool Point</h3>
+                    <p>Malviya Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-129">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>BILLIARD&#x27;S ARENA 2.0</h3>
+                    <p>Malviya Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-130">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Infinite Gaming Café</h3>
+                    <p>Malviya Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-131">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Anteiku Pool and Snooker</h3>
+                    <p>Mehrauli</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-132">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Player&#x27;s Club</h3>
+                    <p>Chhatarpur</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-133">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Got balls - Snooker &amp; Pool</h3>
+                    <p>Chhatarpur</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-134">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>GLORY GAMING</h3>
+                    <p>Chhatarpur</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-135">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Nodwin Gaming Arena</h3>
+                    <p>Chhatarpur</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-136">
+                <img src="images/thrill.svg" alt="Thrill &amp; Puzzle">
+                <div>
+                    <h3>Shootout Zone</h3>
+                    <p>Chhatarpur</p>
+                    <span class="tag">Thrill &amp; Puzzle</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-137">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Cheerbox GK2</h3>
+                    <p>Greater Kailash</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-138">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Big Shot Pool &amp; Snooker Parlour</h3>
+                    <p>Greater Kailash</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-139">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Gaming City</h3>
+                    <p>Lajpat Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-140">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>UNDERGROUND VAULT (The Gaming Arena)</h3>
+                    <p>Lajpat Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-141">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>snookupp</h3>
+                    <p>Lajpat Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-142">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>PLAYHAUZ</h3>
+                    <p>Lajpat Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span> <span class="tag">Thrill &amp; Puzzle</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-143">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>ClayGrounds Arena x District Play | Lajpat Nagar</h3>
+                    <p>Lajpat Nagar</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-144">
+                <img src="images/adventure.svg" alt="Adventure">
+                <div>
+                    <h3>Rope Course India</h3>
+                    <p>Green Park</p>
+                    <span class="tag">Adventure</span> <span class="tag">Thrill &amp; Puzzle</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-145">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Gaming Mania</h3>
+                    <p>Kalkaji</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-146">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Snooker Arena</h3>
+                    <p>Kalkaji</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-147">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Sahil Snooker Club</h3>
+                    <p>Kalkaji</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-148">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Alpha Cue – Snooker Club</h3>
+                    <p>Kalkaji</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-149">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>TBR – The Ball Room</h3>
+                    <p>Kalkaji</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-150">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Used Snooker Pool Table India</h3>
+                    <p>Badarpur</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-151">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Cue &amp; Cafe - Snooker &amp; Pool Club</h3>
+                    <p>Badarpur</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-152">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Climb Central Delhi</h3>
+                    <p>Aya Nagar</p>
+                    <span class="tag">Sports</span> <span class="tag">Adventure</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-153">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Yes Minister</h3>
+                    <p>Essex Farms</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-154">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Siri Fort Sports Complex – DDA</h3>
+                    <p>Siri Fort</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-155">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>PlayAll South Ex-1</h3>
+                    <p>South Extension</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-156">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>ClayGrounds x District Play | DefCol</h3>
+                    <p>Defence Colony</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-157">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>RallyGully | Panchsheel Enclave</h3>
+                    <p>Panchsheel Enclave</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-158">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>RallyGully | East of Kailash</h3>
+                    <p>East of Kailash</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            </div>
+            <h3 class="zone">South East Delhi</h3>
+            <div class="grid">
+            <a class="card" href="venue.html#del-159">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Netaji Subhash Sports Complex – DDA</h3>
+                    <p>Jasola</p>
+                    <span class="tag">Gaming &amp; Arcade</span> <span class="tag">Sports</span>
+                </div>
+            </a>
+            </div>
+            <h3 class="zone">East Delhi</h3>
+            <div class="grid">
+            <a class="card" href="venue.html#del-160">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>SINGLE SHOT BOWLING BAR &amp; KITCHEN</h3>
+                    <p>Laxmi Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-161">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Battle Arena Gaming lalita park laxmi nagar</h3>
+                    <p>Laxmi Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-162">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>The Gaming Lounge</h3>
+                    <p>Laxmi Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-163">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Aayush Cafe &amp; Pool Gaming Zone</h3>
+                    <p>Laxmi Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-164">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Hard Balls Pool &amp; Snooker Lounge</h3>
+                    <p>Laxmi Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-165">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Infusion Cafe &amp; Gaming Restaurant</h3>
+                    <p>Laxmi Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-166">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>SIX POT SNOOKER ACADEMY</h3>
+                    <p>Laxmi Nagar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-167">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>SKY GAMER (V3S MALL)</h3>
+                    <p>Nirman Vihar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-168">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Lan Shack Gaming Café</h3>
+                    <p>Nirman Vihar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-169">
+                <img src="images/adventure.svg" alt="Adventure">
+                <div>
+                    <h3>E-O-D Adventure Park</h3>
+                    <p>Mayur Vihar</p>
+                    <span class="tag">Adventure</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-170">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Bowling Alley</h3>
+                    <p>Mayur Vihar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-171">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Golden Cue</h3>
+                    <p>Mayur Vihar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-172">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>EOD Adventure Park</h3>
+                    <p>Mayur Vihar</p>
+                    <span class="tag">Sports</span> <span class="tag">Adventure</span> <span class="tag">Interactive &amp; Experiences</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-173">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Gaming Arcade</h3>
+                    <p>Patparganj</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-174">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>RaZZ Gaming Studio</h3>
+                    <p>Patparganj</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-175">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Rolling Stones the Snooker Hub</h3>
+                    <p>Patparganj</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-176">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Bharat Billiards Club</h3>
+                    <p>Vivek Vihar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-177">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>SKY GAMER - CBD Shahdara</h3>
+                    <p>Shahdara</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-178">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>VR Gaming Zone</h3>
+                    <p>Shahdara</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-179">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Hungry Gamerzz</h3>
+                    <p>Shahdara</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-180">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>The billiards</h3>
+                    <p>Shahdara</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-181">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Delhi snooker club</h3>
+                    <p>Shahdara</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-182">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Yamuna Sports Complex – DDA</h3>
+                    <p>Surajmal Vihar</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-183">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Chilla Sports Complex – DDA</h3>
+                    <p>Chilla</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            </div>
+            <h3 class="zone">North East Delhi</h3>
+            <div class="grid">
+            <a class="card" href="venue.html#del-184">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>infinity 8 Gaming zone</h3>
+                    <p>Seelampur</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-185">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Gammer Hub</h3>
+                    <p>Seelampur</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-186">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Cue Zone</h3>
+                    <p>Yamuna Vihar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-187">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>WIN &amp; CHILL GAME ZONE</h3>
+                    <p>Yamuna Vihar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#del-188">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>VRx Gaming Zone</h3>
+                    <p>Yamuna Vihar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            </div>
+        </section>
+
+        <section id="tricity">
+            <h2>Chandigarh Tricity (70 places)</h2>
+            <p>Places in Chandigarh, Mohali, Zirakpur and Panchkula.</p>
+            <h3 class="zone">Chandigarh (UT)</h3>
+            <div class="grid">
+            <a class="card" href="venue.html#chd-001">
+                <img src="images/adventure.svg" alt="Adventure">
+                <div>
+                    <h3>Sukhna Lake Boating</h3>
+                    <p>Sector 1</p>
+                    <span class="tag">Adventure</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-002">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Lake Sports Complex</h3>
+                    <p>Sector 1</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-003">
+                <img src="images/interactive.svg" alt="Interactive &amp; Experiences">
+                <div>
+                    <h3>Rock Garden of Chandigarh</h3>
+                    <p>Sector 1</p>
+                    <span class="tag">Interactive &amp; Experiences</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-004">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Sector 7 Playground / Sports Complex</h3>
+                    <p>Sector 7</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-005">
+                <img src="images/interactive.svg" alt="Interactive &amp; Experiences">
+                <div>
+                    <h3>Government Museum and Art Gallery</h3>
+                    <p>Sector 10</p>
+                    <span class="tag">Interactive &amp; Experiences</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-006">
+                <img src="images/interactive.svg" alt="Interactive &amp; Experiences">
+                <div>
+                    <h3>Chandigarh Architecture Museum</h3>
+                    <p>Sector 10</p>
+                    <span class="tag">Interactive &amp; Experiences</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-007">
+                <img src="images/interactive.svg" alt="Interactive &amp; Experiences">
+                <div>
+                    <h3>Natural History Museum</h3>
+                    <p>Sector 10</p>
+                    <span class="tag">Interactive &amp; Experiences</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-008">
+                <img src="images/interactive.svg" alt="Interactive &amp; Experiences">
+                <div>
+                    <h3>National Gallery of Portraits</h3>
+                    <p>Sector 17</p>
+                    <span class="tag">Interactive &amp; Experiences</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-009">
+                <img src="images/interactive.svg" alt="Interactive &amp; Experiences">
+                <div>
+                    <h3>Le Corbusier Centre</h3>
+                    <p>Sector 19</p>
+                    <span class="tag">Interactive &amp; Experiences</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-010">
+                <img src="images/art.svg" alt="Art &amp; Creative">
+                <div>
+                    <h3>BERRY POTTER-21</h3>
+                    <p>Sector 21</p>
+                    <span class="tag">Art &amp; Creative</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-011">
+                <img src="images/art.svg" alt="Art &amp; Creative">
+                <div>
+                    <h3>The Art Studio by Nikhar Bansal</h3>
+                    <p>Sector 21</p>
+                    <span class="tag">Art &amp; Creative</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-012">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Chandigarh Billiards</h3>
+                    <p>Sector 22</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-013">
+                <img src="images/art.svg" alt="Art &amp; Creative">
+                <div>
+                    <h3>Claymor Studio</h3>
+                    <p>Sector 26</p>
+                    <span class="tag">Art &amp; Creative</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-014">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Royal Cue Club Pool &amp; Snooker</h3>
+                    <p>Sector 28</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-015">
+                <img src="images/art.svg" alt="Art &amp; Creative">
+                <div>
+                    <h3>Artisan art and craft classes</h3>
+                    <p>Sector 28</p>
+                    <span class="tag">Art &amp; Creative</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-016">
+                <img src="images/thrill.svg" alt="Thrill &amp; Puzzle">
+                <div>
+                    <h3>Mystery Rooms Chandigarh</h3>
+                    <p>Sector 35</p>
+                    <span class="tag">Thrill &amp; Puzzle</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-017">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>LXG (League of Extraordinary Gamers)</h3>
+                    <p>Sector 36</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-018">
+                <img src="images/art.svg" alt="Art &amp; Creative">
+                <div>
+                    <h3>Strokes &amp; Verses Studio By Balpreet</h3>
+                    <p>Sector 37</p>
+                    <span class="tag">Art &amp; Creative</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-019">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Chandigarh 38 Cue Club</h3>
+                    <p>Sector 38</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-020">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Sector 38 (West) Sports Complex</h3>
+                    <p>Sector 38</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-021">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Sports Complex Sector 42</h3>
+                    <p>Sector 42</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-022">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Sector 43 Sports Complex</h3>
+                    <p>Sector 43</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-023">
+                <img src="images/art.svg" alt="Art &amp; Creative">
+                <div>
+                    <h3>Deepakriti Institute of Creative Arts</h3>
+                    <p>Sector 44</p>
+                    <span class="tag">Art &amp; Creative</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-024">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Pickleyard Club</h3>
+                    <p>Sector 44</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-025">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>The Game Palacio</h3>
+                    <p>Industrial Area Phase 1</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-026">
+                <img src="images/art.svg" alt="Art &amp; Creative">
+                <div>
+                    <h3>Munay - Pottery Studio</h3>
+                    <p>Industrial Area Phase 1</p>
+                    <span class="tag">Art &amp; Creative</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-027">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Casa Club</h3>
+                    <p>Across Chandigarh</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-028">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Project Play Chandigarh</h3>
+                    <p>Across Chandigarh</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-029">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Legacy Matters Pickleball</h3>
+                    <p>Across Chandigarh</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-030">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Court&amp;Co.</h3>
+                    <p>Across Chandigarh</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-031">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Pickle Valley</h3>
+                    <p>Across Chandigarh</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            </div>
+            <h3 class="zone">Mohali &amp; Kharar (Punjab)</h3>
+            <div class="grid">
+            <a class="card" href="venue.html#chd-032">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>High Class VR</h3>
+                    <p>Phase 5</p>
+                    <span class="tag">Gaming &amp; Arcade</span> <span class="tag">Thrill &amp; Puzzle</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-033">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Sports Complex, Phase 7</h3>
+                    <p>Phase 7</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-034">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Mohali Golf Range</h3>
+                    <p>Sector 65</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-035">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>The Dugout Arena - Mohali</h3>
+                    <p>Sector 67</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-036">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>SPADA Arenas</h3>
+                    <p>Sector 69</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-037">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Shemrock Sports Arena</h3>
+                    <p>Sector 69</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-038">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Club Skyshot</h3>
+                    <p>Sector 74A</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-039">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Chai &amp; Cues (Snooker club)</h3>
+                    <p>Sector 118 (TDI City)</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-040">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Adda Arenas TS x District Play</h3>
+                    <p>Mohali</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-041">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Parvaaaz Sports</h3>
+                    <p>Mohali</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-042">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Masti Zone - Amayra Emporio</h3>
+                    <p>Kharar</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-043">
+                <img src="images/thrill.svg" alt="Thrill &amp; Puzzle">
+                <div>
+                    <h3>SkyJumper Amusement Park - Mohali</h3>
+                    <p>Kharar</p>
+                    <span class="tag">Thrill &amp; Puzzle</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-044">
+                <img src="images/thrill.svg" alt="Thrill &amp; Puzzle">
+                <div>
+                    <h3>Xtreme Warzone Paintball</h3>
+                    <p>Kharar</p>
+                    <span class="tag">Thrill &amp; Puzzle</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-045">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>MJ Sports Arena</h3>
+                    <p>Kharar</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-046">
+                <img src="images/thrill.svg" alt="Thrill &amp; Puzzle">
+                <div>
+                    <h3>Hot Shots Paintball</h3>
+                    <p>Nayagaon &amp; New Chandigarh</p>
+                    <span class="tag">Thrill &amp; Puzzle</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-047">
+                <img src="images/art.svg" alt="Art &amp; Creative">
+                <div>
+                    <h3>Aura Pottery</h3>
+                    <p>Nayagaon &amp; New Chandigarh</p>
+                    <span class="tag">Art &amp; Creative</span>
+                </div>
+            </a>
+            </div>
+            <h3 class="zone">Zirakpur (Punjab)</h3>
+            <div class="grid">
+            <a class="card" href="venue.html#chd-048">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>HopUp Chandigarh</h3>
+                    <p>Singhpura (Expressway)</p>
+                    <span class="tag">Gaming &amp; Arcade</span> <span class="tag">Adventure</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-049">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>WOOP Chandigarh</h3>
+                    <p>Singhpura (Expressway)</p>
+                    <span class="tag">Gaming &amp; Arcade</span> <span class="tag">Adventure</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-050">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Timezone Dhillon Plaza Zirakpur</h3>
+                    <p>Singhpura (Expressway)</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-051">
+                <img src="images/thrill.svg" alt="Thrill &amp; Puzzle">
+                <div>
+                    <h3>SkyJumper Trampoline Park - Chandigarh</h3>
+                    <p>Oxford Street</p>
+                    <span class="tag">Thrill &amp; Puzzle</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-052">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>72 Mad Street</h3>
+                    <p>Zirakpur</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-053">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Turfsquad Sports Arena TS x District Play</h3>
+                    <p>Zirakpur</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-054">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>The Dugout Arena - Zirakpur</h3>
+                    <p>Zirakpur</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-055">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>The Grand Turf Zirakpur</h3>
+                    <p>Zirakpur</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-056">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Ministry of Sports</h3>
+                    <p>Zirakpur</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-057">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>RallyGully | The Social Court</h3>
+                    <p>Zirakpur</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-058">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Battledore Badminton Academy</h3>
+                    <p>Zirakpur</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-059">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Tiki Taka Arena</h3>
+                    <p>Zirakpur</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-060">
+                <img src="images/interactive.svg" alt="Interactive &amp; Experiences">
+                <div>
+                    <h3>Chhatbir Zoo (Mahendra Chaudhary Zoological Park)</h3>
+                    <p>Chhatbir</p>
+                    <span class="tag">Interactive &amp; Experiences</span>
+                </div>
+            </a>
+            </div>
+            <h3 class="zone">Panchkula (Haryana)</h3>
+            <div class="grid">
+            <a class="card" href="venue.html#chd-061">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Tau Devi Lal Stadium and Sports Complex</h3>
+                    <p>Sector 3</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-062">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Sniper Spot Pool Snooker</h3>
+                    <p>Sector 7</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-063">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Dr. Kamal&#x27;s Snook and Bhook</h3>
+                    <p>Sector 11</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-064">
+                <img src="images/gaming.svg" alt="Gaming &amp; Arcade">
+                <div>
+                    <h3>Ashiana Gaming Centre</h3>
+                    <p>Sector 12-A</p>
+                    <span class="tag">Gaming &amp; Arcade</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-065">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Bunny Kicks</h3>
+                    <p>Panchkula</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-066">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>TopSpin Club</h3>
+                    <p>Panchkula</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-067">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Club Ivy Box Cricket and Pickleball</h3>
+                    <p>Panchkula</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-068">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>Bharat Sports Club</h3>
+                    <p>Panchkula</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-069">
+                <img src="images/sports.svg" alt="Sports">
+                <div>
+                    <h3>The Bani Club</h3>
+                    <p>Panchkula</p>
+                    <span class="tag">Sports</span>
+                </div>
+            </a>
+            <a class="card" href="venue.html#chd-070">
+                <img src="images/adventure.svg" alt="Adventure">
+                <div>
+                    <h3>Morni Hills</h3>
+                    <p>Morni Hills</p>
+                    <span class="tag">Adventure</span>
+                </div>
+            </a>
+            </div>
+        </section>
+
+        <section id="gaming">
+            <h2>🎮 Gaming &amp; Arcade</h2>
+            <p>158 places. Click a name to see its details.</p>
+            <h3 class="zone">In Delhi</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-009">Playstation by mohit</a></li>
+                <li><a href="venue.html#del-010">Ama Zone Point</a></li>
+                <li><a href="venue.html#del-011">M.arya Snooker Hub</a></li>
+                <li><a href="venue.html#del-012">Game heaven</a></li>
+                <li><a href="venue.html#del-013">KnockOut Gaming Lounge</a></li>
+                <li><a href="venue.html#del-015">Gaming Adda</a></li>
+                <li><a href="venue.html#del-016">Q balls</a></li>
+                <li><a href="venue.html#del-018">Gaming Universe</a></li>
+                <li><a href="venue.html#del-019">M Snooker &amp; Pool Lounge</a></li>
+                <li><a href="venue.html#del-020">RampUp Gaming Café</a></li>
+                <li><a href="venue.html#del-021">PIXEL PIT Gaming zone</a></li>
+                <li><a href="venue.html#del-022">Next Level Gaming Zone</a></li>
+                <li><a href="venue.html#del-023">Cue N Crown</a></li>
+                <li><a href="venue.html#del-024">Trick Shot Snooker &amp; Cafe</a></li>
+                <li><a href="venue.html#del-025">Gamevault gaming zone</a></li>
+                <li><a href="venue.html#del-026">Khass Gaming Zone/Cafe</a></li>
+                <li><a href="venue.html#del-027">Red Balls Reloaded (Snooker Academy)</a></li>
+                <li><a href="venue.html#del-029">Next Level Gaming Zone</a></li>
+                <li><a href="venue.html#del-030">Cue Club</a></li>
+                <li><a href="venue.html#del-034">NxGT Gaming Lounge</a></li>
+                <li><a href="venue.html#del-035">Arcade Gaming Lounge</a></li>
+                <li><a href="venue.html#del-036">Nexus Gaming</a></li>
+                <li><a href="venue.html#del-037">Cueotic Snooker Center</a></li>
+                <li><a href="venue.html#del-038">Bad Shot Snooker Club</a></li>
+                <li><a href="venue.html#del-039">Smash snooker club and cafe</a></li>
+                <li><a href="venue.html#del-040">Abhay Game Centre</a></li>
+                <li><a href="venue.html#del-041">GameZone Narela</a></li>
+                <li><a href="venue.html#del-042">Bamboo cafe snooker center</a></li>
+                <li><a href="venue.html#del-043">King&#x27;s Club</a></li>
+                <li><a href="venue.html#del-044">Gaden Snooker</a></li>
+                <li><a href="venue.html#del-045">House of Boards</a></li>
+                <li><a href="venue.html#del-046">Nostalgia Cafe</a></li>
+                <li><a href="venue.html#del-047">Game Place</a></li>
+                <li><a href="venue.html#del-048">Game District</a></li>
+                <li><a href="venue.html#del-049">Sky Gamer</a></li>
+                <li><a href="venue.html#del-050">Fundoo Game Zone</a></li>
+                <li><a href="venue.html#del-051">SnookerWala</a></li>
+                <li><a href="venue.html#del-052">Snooker ADDA &amp; Gaming Zone</a></li>
+                <li><a href="venue.html#del-053">The Break Zone</a></li>
+                <li><a href="venue.html#del-060">The Game Palacio</a></li>
+                <li><a href="venue.html#del-061">Timezone — Unity One Elegante Mall</a></li>
+                <li><a href="venue.html#del-062">Play Ink — Tattoo Studio &amp; Board Game Café</a></li>
+                <li><a href="venue.html#del-063">Stopshot Snooker &amp; Café</a></li>
+                <li><a href="venue.html#del-064">YELLO Play Area</a></li>
+                <li><a href="venue.html#del-066">Play and Plate | Gaming Arena</a></li>
+                <li><a href="venue.html#del-067">GAMEVERSE Shalimar Bagh</a></li>
+                <li><a href="venue.html#del-068">Oxzypool &amp; Snooker Centre</a></li>
+                <li><a href="venue.html#del-069">Aroplay - Snooker, Pool &amp; Cafe</a></li>
+                <li><a href="venue.html#del-070">House Of Giggles - Indoor Playarea and Birthday Party</a></li>
+                <li><a href="venue.html#del-071">Major Dhyan Chand Sports Complex – DDA</a></li>
+                <li><a href="venue.html#del-072">The Pool Adda</a></li>
+                <li><a href="venue.html#del-073">BZURKK!! Gaming Arcade and Golf Simulator</a></li>
+                <li><a href="venue.html#del-076">Zoreko - Rajouri Garden</a></li>
+                <li><a href="venue.html#del-077">GAMING ARCADE BY DDG</a></li>
+                <li><a href="venue.html#del-078">Cue&amp;Ctrl</a></li>
+                <li><a href="venue.html#del-079">Garrison Snooker &amp; Pool Lounge</a></li>
+                <li><a href="venue.html#del-080">THE ALPHA CUE</a></li>
+                <li><a href="venue.html#del-081">Clubhouse</a></li>
+                <li><a href="venue.html#del-082">Paschim Vihar Sports Complex – DDA</a></li>
+                <li><a href="venue.html#del-083">Zoreko</a></li>
+                <li><a href="venue.html#del-084">Snookin Café</a></li>
+                <li><a href="venue.html#del-085">Buddies Snooker &amp; Pool</a></li>
+                <li><a href="venue.html#del-087">SNOOK Time - The snooker center</a></li>
+                <li><a href="venue.html#del-088">Entertainment Anytime- Snooker, 8 Ball Pool &amp; Food</a></li>
+                <li><a href="venue.html#del-089">Middle pocket</a></li>
+                <li><a href="venue.html#del-090">Snooker Club 147</a></li>
+                <li><a href="venue.html#del-091">SNOOKER BOSS</a></li>
+                <li><a href="venue.html#del-092">Dev Gaming Zone</a></li>
+                <li><a href="venue.html#del-093">Snookaddict snooker</a></li>
+                <li><a href="venue.html#del-094">Star Gaming</a></li>
+                <li><a href="venue.html#del-096">JS Gaming Zone</a></li>
+                <li><a href="venue.html#del-097">Krish Billiard</a></li>
+                <li><a href="venue.html#del-098">Pandit Billiards Co</a></li>
+                <li><a href="venue.html#del-099">Sikka And Smash Gaming Arcade</a></li>
+                <li><a href="venue.html#del-100">POCKETS Pool &amp; Snooker</a></li>
+                <li><a href="venue.html#del-101">POOL OWL</a></li>
+                <li><a href="venue.html#del-102">Timezone – Pacific Mall Tagore Garden</a></li>
+                <li><a href="venue.html#del-103">Blaaze – Pacific Mall Tagore Garden</a></li>
+                <li><a href="venue.html#del-104">Dave &amp; Buster&#x27;s Delhi</a></li>
+                <li><a href="venue.html#del-105">Timezone Vegas Mall Delhi</a></li>
+                <li><a href="venue.html#del-106">Masti Zone</a></li>
+                <li><a href="venue.html#del-107">Smaaash Dwarka</a></li>
+                <li><a href="venue.html#del-108">Glitch Gafe (Gaming Cafe)</a></li>
+                <li><a href="venue.html#del-111">JDD POOL &amp; SNOOKER ACADEMY</a></li>
+                <li><a href="venue.html#del-112">The Pool Hub Gaming</a></li>
+                <li><a href="venue.html#del-113">The Spot (Snooker &amp; Pool Center)</a></li>
+                <li><a href="venue.html#del-114">Respawn Gaming Café</a></li>
+                <li><a href="venue.html#del-115">Playroom Café</a></li>
+                <li><a href="venue.html#del-116">Black Pot snooker</a></li>
+                <li><a href="venue.html#del-117">Cuewix</a></li>
+                <li><a href="venue.html#del-118">Timezone Ambience Mall - Vasant Kunj</a></li>
+                <li><a href="venue.html#del-119">Tumble House Duplo</a></li>
+                <li><a href="venue.html#del-122">The Neon Cafe &amp; Bowl</a></li>
+                <li><a href="venue.html#del-125">Lazer Crazer Delhi</a></li>
+                <li><a href="venue.html#del-127">WX Snooker Point</a></li>
+                <li><a href="venue.html#del-128">Royal Snooker Pool Point</a></li>
+                <li><a href="venue.html#del-129">BILLIARD&#x27;S ARENA 2.0</a></li>
+                <li><a href="venue.html#del-130">Infinite Gaming Café</a></li>
+                <li><a href="venue.html#del-131">Anteiku Pool and Snooker</a></li>
+                <li><a href="venue.html#del-132">Player&#x27;s Club</a></li>
+                <li><a href="venue.html#del-133">Got balls - Snooker &amp; Pool</a></li>
+                <li><a href="venue.html#del-134">GLORY GAMING</a></li>
+                <li><a href="venue.html#del-135">Nodwin Gaming Arena</a></li>
+                <li><a href="venue.html#del-137">Cheerbox GK2</a></li>
+                <li><a href="venue.html#del-138">Big Shot Pool &amp; Snooker Parlour</a></li>
+                <li><a href="venue.html#del-139">Gaming City</a></li>
+                <li><a href="venue.html#del-140">UNDERGROUND VAULT (The Gaming Arena)</a></li>
+                <li><a href="venue.html#del-141">snookupp</a></li>
+                <li><a href="venue.html#del-142">PLAYHAUZ</a></li>
+                <li><a href="venue.html#del-145">Gaming Mania</a></li>
+                <li><a href="venue.html#del-146">Snooker Arena</a></li>
+                <li><a href="venue.html#del-147">Sahil Snooker Club</a></li>
+                <li><a href="venue.html#del-148">Alpha Cue – Snooker Club</a></li>
+                <li><a href="venue.html#del-149">TBR – The Ball Room</a></li>
+                <li><a href="venue.html#del-150">Used Snooker Pool Table India</a></li>
+                <li><a href="venue.html#del-151">Cue &amp; Cafe - Snooker &amp; Pool Club</a></li>
+                <li><a href="venue.html#del-153">Yes Minister</a></li>
+                <li><a href="venue.html#del-159">Netaji Subhash Sports Complex – DDA</a></li>
+                <li><a href="venue.html#del-160">SINGLE SHOT BOWLING BAR &amp; KITCHEN</a></li>
+                <li><a href="venue.html#del-161">Battle Arena Gaming lalita park laxmi nagar</a></li>
+                <li><a href="venue.html#del-162">The Gaming Lounge</a></li>
+                <li><a href="venue.html#del-163">Aayush Cafe &amp; Pool Gaming Zone</a></li>
+                <li><a href="venue.html#del-164">Hard Balls Pool &amp; Snooker Lounge</a></li>
+                <li><a href="venue.html#del-165">Infusion Cafe &amp; Gaming Restaurant</a></li>
+                <li><a href="venue.html#del-166">SIX POT SNOOKER ACADEMY</a></li>
+                <li><a href="venue.html#del-167">SKY GAMER (V3S MALL)</a></li>
+                <li><a href="venue.html#del-168">Lan Shack Gaming Café</a></li>
+                <li><a href="venue.html#del-170">Bowling Alley</a></li>
+                <li><a href="venue.html#del-171">Golden Cue</a></li>
+                <li><a href="venue.html#del-173">Gaming Arcade</a></li>
+                <li><a href="venue.html#del-174">RaZZ Gaming Studio</a></li>
+                <li><a href="venue.html#del-175">Rolling Stones the Snooker Hub</a></li>
+                <li><a href="venue.html#del-176">Bharat Billiards Club</a></li>
+                <li><a href="venue.html#del-177">SKY GAMER - CBD Shahdara</a></li>
+                <li><a href="venue.html#del-178">VR Gaming Zone</a></li>
+                <li><a href="venue.html#del-179">Hungry Gamerzz</a></li>
+                <li><a href="venue.html#del-180">The billiards</a></li>
+                <li><a href="venue.html#del-181">Delhi snooker club</a></li>
+                <li><a href="venue.html#del-184">infinity 8 Gaming zone</a></li>
+                <li><a href="venue.html#del-185">Gammer Hub</a></li>
+                <li><a href="venue.html#del-186">Cue Zone</a></li>
+                <li><a href="venue.html#del-187">WIN &amp; CHILL GAME ZONE</a></li>
+                <li><a href="venue.html#del-188">VRx Gaming Zone</a></li>
+            </ul>
+            <h3 class="zone">In Chandigarh Tricity</h3>
+            <ul class="pills">
+                <li><a href="venue.html#chd-012">Chandigarh Billiards</a></li>
+                <li><a href="venue.html#chd-014">Royal Cue Club Pool &amp; Snooker</a></li>
+                <li><a href="venue.html#chd-017">LXG (League of Extraordinary Gamers)</a></li>
+                <li><a href="venue.html#chd-019">Chandigarh 38 Cue Club</a></li>
+                <li><a href="venue.html#chd-025">The Game Palacio</a></li>
+                <li><a href="venue.html#chd-032">High Class VR</a></li>
+                <li><a href="venue.html#chd-039">Chai &amp; Cues (Snooker club)</a></li>
+                <li><a href="venue.html#chd-042">Masti Zone - Amayra Emporio</a></li>
+                <li><a href="venue.html#chd-048">HopUp Chandigarh</a></li>
+                <li><a href="venue.html#chd-049">WOOP Chandigarh</a></li>
+                <li><a href="venue.html#chd-050">Timezone Dhillon Plaza Zirakpur</a></li>
+                <li><a href="venue.html#chd-052">72 Mad Street</a></li>
+                <li><a href="venue.html#chd-062">Sniper Spot Pool Snooker</a></li>
+                <li><a href="venue.html#chd-063">Dr. Kamal&#x27;s Snook and Bhook</a></li>
+                <li><a href="venue.html#chd-064">Ashiana Gaming Centre</a></li>
+            </ul>
+        </section>
+
+        <section id="sports">
+            <h2>⚽ Sports</h2>
+            <p>60 places. Click a name to see its details.</p>
+            <h3 class="zone">In Delhi</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-014">Courtside | Karol Bagh</a></li>
+                <li><a href="venue.html#del-031">PlayAll GTB Model Town</a></li>
+                <li><a href="venue.html#del-056">Play Haus – Adventure Island Rohini</a></li>
+                <li><a href="venue.html#del-057">Rohini Sports Complex – DDA</a></li>
+                <li><a href="venue.html#del-058">PlayAll AHS Rohini</a></li>
+                <li><a href="venue.html#del-059">PlayAll MAPS Rohini 18</a></li>
+                <li><a href="venue.html#del-065">PlayAll APS Pitampura</a></li>
+                <li><a href="venue.html#del-071">Major Dhyan Chand Sports Complex – DDA</a></li>
+                <li><a href="venue.html#del-082">Paschim Vihar Sports Complex – DDA</a></li>
+                <li><a href="venue.html#del-095">Hari Nagar Sports Complex – DDA</a></li>
+                <li><a href="venue.html#del-109">Dwarka Sports Complex – DDA</a></li>
+                <li><a href="venue.html#del-110">PlayAll DIS Dwarka</a></li>
+                <li><a href="venue.html#del-120">BoulderBox</a></li>
+                <li><a href="venue.html#del-121">Vasant Kunj Sports Complex – DDA</a></li>
+                <li><a href="venue.html#del-123">Saket Sports Complex – DDA</a></li>
+                <li><a href="venue.html#del-124">Pick A Ball | Saket</a></li>
+                <li><a href="venue.html#del-143">ClayGrounds Arena x District Play | Lajpat Nagar</a></li>
+                <li><a href="venue.html#del-152">Climb Central Delhi</a></li>
+                <li><a href="venue.html#del-154">Siri Fort Sports Complex – DDA</a></li>
+                <li><a href="venue.html#del-155">PlayAll South Ex-1</a></li>
+                <li><a href="venue.html#del-156">ClayGrounds x District Play | DefCol</a></li>
+                <li><a href="venue.html#del-157">RallyGully | Panchsheel Enclave</a></li>
+                <li><a href="venue.html#del-158">RallyGully | East of Kailash</a></li>
+                <li><a href="venue.html#del-159">Netaji Subhash Sports Complex – DDA</a></li>
+                <li><a href="venue.html#del-172">EOD Adventure Park</a></li>
+                <li><a href="venue.html#del-182">Yamuna Sports Complex – DDA</a></li>
+                <li><a href="venue.html#del-183">Chilla Sports Complex – DDA</a></li>
+            </ul>
+            <h3 class="zone">In Chandigarh Tricity</h3>
+            <ul class="pills">
+                <li><a href="venue.html#chd-002">Lake Sports Complex</a></li>
+                <li><a href="venue.html#chd-004">Sector 7 Playground / Sports Complex</a></li>
+                <li><a href="venue.html#chd-020">Sector 38 (West) Sports Complex</a></li>
+                <li><a href="venue.html#chd-021">Sports Complex Sector 42</a></li>
+                <li><a href="venue.html#chd-022">Sector 43 Sports Complex</a></li>
+                <li><a href="venue.html#chd-024">Pickleyard Club</a></li>
+                <li><a href="venue.html#chd-027">Casa Club</a></li>
+                <li><a href="venue.html#chd-028">Project Play Chandigarh</a></li>
+                <li><a href="venue.html#chd-029">Legacy Matters Pickleball</a></li>
+                <li><a href="venue.html#chd-030">Court&amp;Co.</a></li>
+                <li><a href="venue.html#chd-031">Pickle Valley</a></li>
+                <li><a href="venue.html#chd-033">Sports Complex, Phase 7</a></li>
+                <li><a href="venue.html#chd-034">Mohali Golf Range</a></li>
+                <li><a href="venue.html#chd-035">The Dugout Arena - Mohali</a></li>
+                <li><a href="venue.html#chd-036">SPADA Arenas</a></li>
+                <li><a href="venue.html#chd-037">Shemrock Sports Arena</a></li>
+                <li><a href="venue.html#chd-038">Club Skyshot</a></li>
+                <li><a href="venue.html#chd-040">Adda Arenas TS x District Play</a></li>
+                <li><a href="venue.html#chd-041">Parvaaaz Sports</a></li>
+                <li><a href="venue.html#chd-045">MJ Sports Arena</a></li>
+                <li><a href="venue.html#chd-053">Turfsquad Sports Arena TS x District Play</a></li>
+                <li><a href="venue.html#chd-054">The Dugout Arena - Zirakpur</a></li>
+                <li><a href="venue.html#chd-055">The Grand Turf Zirakpur</a></li>
+                <li><a href="venue.html#chd-056">Ministry of Sports</a></li>
+                <li><a href="venue.html#chd-057">RallyGully | The Social Court</a></li>
+                <li><a href="venue.html#chd-058">Battledore Badminton Academy</a></li>
+                <li><a href="venue.html#chd-059">Tiki Taka Arena</a></li>
+                <li><a href="venue.html#chd-061">Tau Devi Lal Stadium and Sports Complex</a></li>
+                <li><a href="venue.html#chd-065">Bunny Kicks</a></li>
+                <li><a href="venue.html#chd-066">TopSpin Club</a></li>
+                <li><a href="venue.html#chd-067">Club Ivy Box Cricket and Pickleball</a></li>
+                <li><a href="venue.html#chd-068">Bharat Sports Club</a></li>
+                <li><a href="venue.html#chd-069">The Bani Club</a></li>
+            </ul>
+        </section>
+
+        <section id="thrill">
+            <h2>🔐 Thrill &amp; Puzzle</h2>
+            <p>21 places. Click a name to see its details.</p>
+            <h3 class="zone">In Delhi</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-003">Mystery Rooms</a></li>
+                <li><a href="venue.html#del-004">The Hidden Hour Delhi (Connaught Place) - Mystery Escape Rooms</a></li>
+                <li><a href="venue.html#del-018">Gaming Universe</a></li>
+                <li><a href="venue.html#del-032">CodeBreak 60</a></li>
+                <li><a href="venue.html#del-033">Laser Fighting Zone</a></li>
+                <li><a href="venue.html#del-054">SkyJumper Trampoline &amp; Amusement Park</a></li>
+                <li><a href="venue.html#del-055">Volcanic Entertainment – Virtual Island</a></li>
+                <li><a href="venue.html#del-074">Mystery Rooms Punjabi Bagh, Delhi - OFFICIAL Escape Rooms</a></li>
+                <li><a href="venue.html#del-075">Xtreme By Tingaland</a></li>
+                <li><a href="venue.html#del-086">SkyJumper Amusement Park</a></li>
+                <li><a href="venue.html#del-125">Lazer Crazer Delhi</a></li>
+                <li><a href="venue.html#del-126">The Hidden Hour Delhi (Hauz Khas Village) - Mystery Escape Rooms</a></li>
+                <li><a href="venue.html#del-136">Shootout Zone</a></li>
+                <li><a href="venue.html#del-142">PLAYHAUZ</a></li>
+                <li><a href="venue.html#del-144">Rope Course India</a></li>
+            </ul>
+            <h3 class="zone">In Chandigarh Tricity</h3>
+            <ul class="pills">
+                <li><a href="venue.html#chd-016">Mystery Rooms Chandigarh</a></li>
+                <li><a href="venue.html#chd-032">High Class VR</a></li>
+                <li><a href="venue.html#chd-043">SkyJumper Amusement Park - Mohali</a></li>
+                <li><a href="venue.html#chd-044">Xtreme Warzone Paintball</a></li>
+                <li><a href="venue.html#chd-046">Hot Shots Paintball</a></li>
+                <li><a href="venue.html#chd-051">SkyJumper Trampoline Park - Chandigarh</a></li>
+            </ul>
+        </section>
+
+        <section id="adventure">
+            <h2>🧗 Adventure</h2>
+            <p>10 places. Click a name to see its details.</p>
+            <h3 class="zone">In Delhi</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-103">Blaaze – Pacific Mall Tagore Garden</a></li>
+                <li><a href="venue.html#del-120">BoulderBox</a></li>
+                <li><a href="venue.html#del-144">Rope Course India</a></li>
+                <li><a href="venue.html#del-152">Climb Central Delhi</a></li>
+                <li><a href="venue.html#del-169">E-O-D Adventure Park</a></li>
+                <li><a href="venue.html#del-172">EOD Adventure Park</a></li>
+            </ul>
+            <h3 class="zone">In Chandigarh Tricity</h3>
+            <ul class="pills">
+                <li><a href="venue.html#chd-001">Sukhna Lake Boating</a></li>
+                <li><a href="venue.html#chd-048">HopUp Chandigarh</a></li>
+                <li><a href="venue.html#chd-049">WOOP Chandigarh</a></li>
+                <li><a href="venue.html#chd-070">Morni Hills</a></li>
+            </ul>
+        </section>
+
+        <section id="art">
+            <h2>🎨 Art &amp; Creative</h2>
+            <p>12 places. Click a name to see its details.</p>
+            <h3 class="zone">In Delhi</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-001">Kenangan Coffee</a></li>
+                <li><a href="venue.html#del-002">Cafe Hawkers</a></li>
+                <li><a href="venue.html#del-017">Maasa Production Pvt. Ltd.</a></li>
+                <li><a href="venue.html#del-028">Studio Pottery classes By Anisha Gupta Jain</a></li>
+            </ul>
+            <h3 class="zone">In Chandigarh Tricity</h3>
+            <ul class="pills">
+                <li><a href="venue.html#chd-010">BERRY POTTER-21</a></li>
+                <li><a href="venue.html#chd-011">The Art Studio by Nikhar Bansal</a></li>
+                <li><a href="venue.html#chd-013">Claymor Studio</a></li>
+                <li><a href="venue.html#chd-015">Artisan art and craft classes</a></li>
+                <li><a href="venue.html#chd-018">Strokes &amp; Verses Studio By Balpreet</a></li>
+                <li><a href="venue.html#chd-023">Deepakriti Institute of Creative Arts</a></li>
+                <li><a href="venue.html#chd-026">Munay - Pottery Studio</a></li>
+                <li><a href="venue.html#chd-047">Aura Pottery</a></li>
+            </ul>
+        </section>
+
+        <section id="interactive">
+            <h2>🏛️ Interactive &amp; Experiences</h2>
+            <p>14 places. Click a name to see its details.</p>
+            <h3 class="zone">In Delhi</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-005">Museum of Illusions</a></li>
+                <li><a href="venue.html#del-006">Charkha Museum</a></li>
+                <li><a href="venue.html#del-007">Khadi Museum</a></li>
+                <li><a href="venue.html#del-008">Metro Museum</a></li>
+                <li><a href="venue.html#del-018">Gaming Universe</a></li>
+                <li><a href="venue.html#del-056">Play Haus – Adventure Island Rohini</a></li>
+                <li><a href="venue.html#del-172">EOD Adventure Park</a></li>
+            </ul>
+            <h3 class="zone">In Chandigarh Tricity</h3>
+            <ul class="pills">
+                <li><a href="venue.html#chd-003">Rock Garden of Chandigarh</a></li>
+                <li><a href="venue.html#chd-005">Government Museum and Art Gallery</a></li>
+                <li><a href="venue.html#chd-006">Chandigarh Architecture Museum</a></li>
+                <li><a href="venue.html#chd-007">Natural History Museum</a></li>
+                <li><a href="venue.html#chd-008">National Gallery of Portraits</a></li>
+                <li><a href="venue.html#chd-009">Le Corbusier Centre</a></li>
+                <li><a href="venue.html#chd-060">Chhatbir Zoo (Mahendra Chaudhary Zoological Park)</a></li>
+            </ul>
+        </section>
+
+        <section id="az">
+            <h2>A to Z list</h2>
+            <p>All 258 places in alphabetical order. Click a name to see its details.</p>
+            <h3 class="zone" id="az-A">A</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-163">Aayush Cafe &amp; Pool Gaming Zone (Delhi)</a></li>
+                <li><a href="venue.html#del-040">Abhay Game Centre (Delhi)</a></li>
+                <li><a href="venue.html#chd-040">Adda Arenas TS x District Play (Tricity)</a></li>
+                <li><a href="venue.html#del-148">Alpha Cue – Snooker Club (Delhi)</a></li>
+                <li><a href="venue.html#del-010">Ama Zone Point (Delhi)</a></li>
+                <li><a href="venue.html#del-131">Anteiku Pool and Snooker (Delhi)</a></li>
+                <li><a href="venue.html#del-035">Arcade Gaming Lounge (Delhi)</a></li>
+                <li><a href="venue.html#del-069">Aroplay - Snooker, Pool &amp; Cafe (Delhi)</a></li>
+                <li><a href="venue.html#chd-015">Artisan art and craft classes (Tricity)</a></li>
+                <li><a href="venue.html#chd-064">Ashiana Gaming Centre (Tricity)</a></li>
+                <li><a href="venue.html#chd-047">Aura Pottery (Tricity)</a></li>
+            </ul>
+            <h3 class="zone" id="az-B">B</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-038">Bad Shot Snooker Club (Delhi)</a></li>
+                <li><a href="venue.html#del-042">Bamboo cafe snooker center (Delhi)</a></li>
+                <li><a href="venue.html#del-161">Battle Arena Gaming lalita park laxmi nagar (Delhi)</a></li>
+                <li><a href="venue.html#chd-058">Battledore Badminton Academy (Tricity)</a></li>
+                <li><a href="venue.html#chd-010">BERRY POTTER-21 (Tricity)</a></li>
+                <li><a href="venue.html#del-176">Bharat Billiards Club (Delhi)</a></li>
+                <li><a href="venue.html#chd-068">Bharat Sports Club (Tricity)</a></li>
+                <li><a href="venue.html#del-138">Big Shot Pool &amp; Snooker Parlour (Delhi)</a></li>
+                <li><a href="venue.html#del-129">BILLIARD&#x27;S ARENA 2.0 (Delhi)</a></li>
+                <li><a href="venue.html#del-103">Blaaze – Pacific Mall Tagore Garden (Delhi)</a></li>
+                <li><a href="venue.html#del-116">Black Pot snooker (Delhi)</a></li>
+                <li><a href="venue.html#del-120">BoulderBox (Delhi)</a></li>
+                <li><a href="venue.html#del-170">Bowling Alley (Delhi)</a></li>
+                <li><a href="venue.html#del-085">Buddies Snooker &amp; Pool (Delhi)</a></li>
+                <li><a href="venue.html#chd-065">Bunny Kicks (Tricity)</a></li>
+                <li><a href="venue.html#del-073">BZURKK!! Gaming Arcade and Golf Simulator (Delhi)</a></li>
+            </ul>
+            <h3 class="zone" id="az-C">C</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-002">Cafe Hawkers (Delhi)</a></li>
+                <li><a href="venue.html#chd-027">Casa Club (Tricity)</a></li>
+                <li><a href="venue.html#chd-039">Chai &amp; Cues (Snooker club) (Tricity)</a></li>
+                <li><a href="venue.html#chd-019">Chandigarh 38 Cue Club (Tricity)</a></li>
+                <li><a href="venue.html#chd-006">Chandigarh Architecture Museum (Tricity)</a></li>
+                <li><a href="venue.html#chd-012">Chandigarh Billiards (Tricity)</a></li>
+                <li><a href="venue.html#del-006">Charkha Museum (Delhi)</a></li>
+                <li><a href="venue.html#del-137">Cheerbox GK2 (Delhi)</a></li>
+                <li><a href="venue.html#chd-060">Chhatbir Zoo (Mahendra Chaudhary Zoological Park) (Tricity)</a></li>
+                <li><a href="venue.html#del-183">Chilla Sports Complex – DDA (Delhi)</a></li>
+                <li><a href="venue.html#del-143">ClayGrounds Arena x District Play | Lajpat Nagar (Delhi)</a></li>
+                <li><a href="venue.html#del-156">ClayGrounds x District Play | DefCol (Delhi)</a></li>
+                <li><a href="venue.html#chd-013">Claymor Studio (Tricity)</a></li>
+                <li><a href="venue.html#del-152">Climb Central Delhi (Delhi)</a></li>
+                <li><a href="venue.html#chd-067">Club Ivy Box Cricket and Pickleball (Tricity)</a></li>
+                <li><a href="venue.html#chd-038">Club Skyshot (Tricity)</a></li>
+                <li><a href="venue.html#del-081">Clubhouse (Delhi)</a></li>
+                <li><a href="venue.html#del-032">CodeBreak 60 (Delhi)</a></li>
+                <li><a href="venue.html#chd-030">Court&amp;Co. (Tricity)</a></li>
+                <li><a href="venue.html#del-014">Courtside | Karol Bagh (Delhi)</a></li>
+                <li><a href="venue.html#del-151">Cue &amp; Cafe - Snooker &amp; Pool Club (Delhi)</a></li>
+                <li><a href="venue.html#del-030">Cue Club (Delhi)</a></li>
+                <li><a href="venue.html#del-023">Cue N Crown (Delhi)</a></li>
+                <li><a href="venue.html#del-186">Cue Zone (Delhi)</a></li>
+                <li><a href="venue.html#del-078">Cue&amp;Ctrl (Delhi)</a></li>
+                <li><a href="venue.html#del-037">Cueotic Snooker Center (Delhi)</a></li>
+                <li><a href="venue.html#del-117">Cuewix (Delhi)</a></li>
+            </ul>
+            <h3 class="zone" id="az-D">D</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-104">Dave &amp; Buster&#x27;s Delhi (Delhi)</a></li>
+                <li><a href="venue.html#chd-023">Deepakriti Institute of Creative Arts (Tricity)</a></li>
+                <li><a href="venue.html#del-181">Delhi snooker club (Delhi)</a></li>
+                <li><a href="venue.html#del-092">Dev Gaming Zone (Delhi)</a></li>
+                <li><a href="venue.html#chd-063">Dr. Kamal&#x27;s Snook and Bhook (Tricity)</a></li>
+                <li><a href="venue.html#del-109">Dwarka Sports Complex – DDA (Delhi)</a></li>
+            </ul>
+            <h3 class="zone" id="az-E">E</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-169">E-O-D Adventure Park (Delhi)</a></li>
+                <li><a href="venue.html#del-088">Entertainment Anytime- Snooker, 8 Ball Pool &amp; Food (Delhi)</a></li>
+                <li><a href="venue.html#del-172">EOD Adventure Park (Delhi)</a></li>
+            </ul>
+            <h3 class="zone" id="az-F">F</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-050">Fundoo Game Zone (Delhi)</a></li>
+            </ul>
+            <h3 class="zone" id="az-G">G</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-044">Gaden Snooker (Delhi)</a></li>
+                <li><a href="venue.html#del-048">Game District (Delhi)</a></li>
+                <li><a href="venue.html#del-012">Game heaven (Delhi)</a></li>
+                <li><a href="venue.html#del-047">Game Place (Delhi)</a></li>
+                <li><a href="venue.html#del-025">Gamevault gaming zone (Delhi)</a></li>
+                <li><a href="venue.html#del-067">GAMEVERSE Shalimar Bagh (Delhi)</a></li>
+                <li><a href="venue.html#del-041">GameZone Narela (Delhi)</a></li>
+                <li><a href="venue.html#del-015">Gaming Adda (Delhi)</a></li>
+                <li><a href="venue.html#del-173">Gaming Arcade (Delhi)</a></li>
+                <li><a href="venue.html#del-077">GAMING ARCADE BY DDG (Delhi)</a></li>
+                <li><a href="venue.html#del-139">Gaming City (Delhi)</a></li>
+                <li><a href="venue.html#del-145">Gaming Mania (Delhi)</a></li>
+                <li><a href="venue.html#del-018">Gaming Universe (Delhi)</a></li>
+                <li><a href="venue.html#del-185">Gammer Hub (Delhi)</a></li>
+                <li><a href="venue.html#del-079">Garrison Snooker &amp; Pool Lounge (Delhi)</a></li>
+                <li><a href="venue.html#del-108">Glitch Gafe (Gaming Cafe) (Delhi)</a></li>
+                <li><a href="venue.html#del-134">GLORY GAMING (Delhi)</a></li>
+                <li><a href="venue.html#del-171">Golden Cue (Delhi)</a></li>
+                <li><a href="venue.html#del-133">Got balls - Snooker &amp; Pool (Delhi)</a></li>
+                <li><a href="venue.html#chd-005">Government Museum and Art Gallery (Tricity)</a></li>
+            </ul>
+            <h3 class="zone" id="az-H">H</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-164">Hard Balls Pool &amp; Snooker Lounge (Delhi)</a></li>
+                <li><a href="venue.html#del-095">Hari Nagar Sports Complex – DDA (Delhi)</a></li>
+                <li><a href="venue.html#chd-032">High Class VR (Tricity)</a></li>
+                <li><a href="venue.html#chd-048">HopUp Chandigarh (Tricity)</a></li>
+                <li><a href="venue.html#chd-046">Hot Shots Paintball (Tricity)</a></li>
+                <li><a href="venue.html#del-045">House of Boards (Delhi)</a></li>
+                <li><a href="venue.html#del-070">House Of Giggles - Indoor Playarea and Birthday Party (Delhi)</a></li>
+                <li><a href="venue.html#del-179">Hungry Gamerzz (Delhi)</a></li>
+            </ul>
+            <h3 class="zone" id="az-I">I</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-130">Infinite Gaming Café (Delhi)</a></li>
+                <li><a href="venue.html#del-184">infinity 8 Gaming zone (Delhi)</a></li>
+                <li><a href="venue.html#del-165">Infusion Cafe &amp; Gaming Restaurant (Delhi)</a></li>
+            </ul>
+            <h3 class="zone" id="az-J">J</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-111">JDD POOL &amp; SNOOKER ACADEMY (Delhi)</a></li>
+                <li><a href="venue.html#del-096">JS Gaming Zone (Delhi)</a></li>
+            </ul>
+            <h3 class="zone" id="az-K">K</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-001">Kenangan Coffee (Delhi)</a></li>
+                <li><a href="venue.html#del-007">Khadi Museum (Delhi)</a></li>
+                <li><a href="venue.html#del-026">Khass Gaming Zone/Cafe (Delhi)</a></li>
+                <li><a href="venue.html#del-043">King&#x27;s Club (Delhi)</a></li>
+                <li><a href="venue.html#del-013">KnockOut Gaming Lounge (Delhi)</a></li>
+                <li><a href="venue.html#del-097">Krish Billiard (Delhi)</a></li>
+            </ul>
+            <h3 class="zone" id="az-L">L</h3>
+            <ul class="pills">
+                <li><a href="venue.html#chd-002">Lake Sports Complex (Tricity)</a></li>
+                <li><a href="venue.html#del-168">Lan Shack Gaming Café (Delhi)</a></li>
+                <li><a href="venue.html#del-033">Laser Fighting Zone (Delhi)</a></li>
+                <li><a href="venue.html#del-125">Lazer Crazer Delhi (Delhi)</a></li>
+                <li><a href="venue.html#chd-009">Le Corbusier Centre (Tricity)</a></li>
+                <li><a href="venue.html#chd-029">Legacy Matters Pickleball (Tricity)</a></li>
+                <li><a href="venue.html#chd-017">LXG (League of Extraordinary Gamers) (Tricity)</a></li>
+            </ul>
+            <h3 class="zone" id="az-M">M</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-019">M Snooker &amp; Pool Lounge (Delhi)</a></li>
+                <li><a href="venue.html#del-011">M.arya Snooker Hub (Delhi)</a></li>
+                <li><a href="venue.html#del-017">Maasa Production Pvt. Ltd. (Delhi)</a></li>
+                <li><a href="venue.html#del-071">Major Dhyan Chand Sports Complex – DDA (Delhi)</a></li>
+                <li><a href="venue.html#del-106">Masti Zone (Delhi)</a></li>
+                <li><a href="venue.html#chd-042">Masti Zone - Amayra Emporio (Tricity)</a></li>
+                <li><a href="venue.html#del-008">Metro Museum (Delhi)</a></li>
+                <li><a href="venue.html#del-089">Middle pocket (Delhi)</a></li>
+                <li><a href="venue.html#chd-056">Ministry of Sports (Tricity)</a></li>
+                <li><a href="venue.html#chd-045">MJ Sports Arena (Tricity)</a></li>
+                <li><a href="venue.html#chd-034">Mohali Golf Range (Tricity)</a></li>
+                <li><a href="venue.html#chd-070">Morni Hills (Tricity)</a></li>
+                <li><a href="venue.html#chd-026">Munay - Pottery Studio (Tricity)</a></li>
+                <li><a href="venue.html#del-005">Museum of Illusions (Delhi)</a></li>
+                <li><a href="venue.html#del-003">Mystery Rooms (Delhi)</a></li>
+                <li><a href="venue.html#chd-016">Mystery Rooms Chandigarh (Tricity)</a></li>
+                <li><a href="venue.html#del-074">Mystery Rooms Punjabi Bagh, Delhi - OFFICIAL Escape Rooms (Delhi)</a></li>
+            </ul>
+            <h3 class="zone" id="az-N">N</h3>
+            <ul class="pills">
+                <li><a href="venue.html#chd-008">National Gallery of Portraits (Tricity)</a></li>
+                <li><a href="venue.html#chd-007">Natural History Museum (Tricity)</a></li>
+                <li><a href="venue.html#del-159">Netaji Subhash Sports Complex – DDA (Delhi)</a></li>
+                <li><a href="venue.html#del-022">Next Level Gaming Zone (Delhi)</a></li>
+                <li><a href="venue.html#del-029">Next Level Gaming Zone (Delhi)</a></li>
+                <li><a href="venue.html#del-036">Nexus Gaming (Delhi)</a></li>
+                <li><a href="venue.html#del-135">Nodwin Gaming Arena (Delhi)</a></li>
+                <li><a href="venue.html#del-046">Nostalgia Cafe (Delhi)</a></li>
+                <li><a href="venue.html#del-034">NxGT Gaming Lounge (Delhi)</a></li>
+            </ul>
+            <h3 class="zone" id="az-O">O</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-068">Oxzypool &amp; Snooker Centre (Delhi)</a></li>
+            </ul>
+            <h3 class="zone" id="az-P">P</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-098">Pandit Billiards Co (Delhi)</a></li>
+                <li><a href="venue.html#chd-041">Parvaaaz Sports (Tricity)</a></li>
+                <li><a href="venue.html#del-082">Paschim Vihar Sports Complex – DDA (Delhi)</a></li>
+                <li><a href="venue.html#del-124">Pick A Ball | Saket (Delhi)</a></li>
+                <li><a href="venue.html#chd-031">Pickle Valley (Tricity)</a></li>
+                <li><a href="venue.html#chd-024">Pickleyard Club (Tricity)</a></li>
+                <li><a href="venue.html#del-021">PIXEL PIT Gaming zone (Delhi)</a></li>
+                <li><a href="venue.html#del-066">Play and Plate | Gaming Arena (Delhi)</a></li>
+                <li><a href="venue.html#del-056">Play Haus – Adventure Island Rohini (Delhi)</a></li>
+                <li><a href="venue.html#del-062">Play Ink — Tattoo Studio &amp; Board Game Café (Delhi)</a></li>
+                <li><a href="venue.html#del-058">PlayAll AHS Rohini (Delhi)</a></li>
+                <li><a href="venue.html#del-065">PlayAll APS Pitampura (Delhi)</a></li>
+                <li><a href="venue.html#del-110">PlayAll DIS Dwarka (Delhi)</a></li>
+                <li><a href="venue.html#del-031">PlayAll GTB Model Town (Delhi)</a></li>
+                <li><a href="venue.html#del-059">PlayAll MAPS Rohini 18 (Delhi)</a></li>
+                <li><a href="venue.html#del-155">PlayAll South Ex-1 (Delhi)</a></li>
+                <li><a href="venue.html#del-132">Player&#x27;s Club (Delhi)</a></li>
+                <li><a href="venue.html#del-142">PLAYHAUZ (Delhi)</a></li>
+                <li><a href="venue.html#del-115">Playroom Café (Delhi)</a></li>
+                <li><a href="venue.html#del-009">Playstation by mohit (Delhi)</a></li>
+                <li><a href="venue.html#del-100">POCKETS Pool &amp; Snooker (Delhi)</a></li>
+                <li><a href="venue.html#del-101">POOL OWL (Delhi)</a></li>
+                <li><a href="venue.html#chd-028">Project Play Chandigarh (Tricity)</a></li>
+            </ul>
+            <h3 class="zone" id="az-Q">Q</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-016">Q balls (Delhi)</a></li>
+            </ul>
+            <h3 class="zone" id="az-R">R</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-158">RallyGully | East of Kailash (Delhi)</a></li>
+                <li><a href="venue.html#del-157">RallyGully | Panchsheel Enclave (Delhi)</a></li>
+                <li><a href="venue.html#chd-057">RallyGully | The Social Court (Tricity)</a></li>
+                <li><a href="venue.html#del-020">RampUp Gaming Café (Delhi)</a></li>
+                <li><a href="venue.html#del-174">RaZZ Gaming Studio (Delhi)</a></li>
+                <li><a href="venue.html#del-027">Red Balls Reloaded (Snooker Academy) (Delhi)</a></li>
+                <li><a href="venue.html#del-114">Respawn Gaming Café (Delhi)</a></li>
+                <li><a href="venue.html#chd-003">Rock Garden of Chandigarh (Tricity)</a></li>
+                <li><a href="venue.html#del-057">Rohini Sports Complex – DDA (Delhi)</a></li>
+                <li><a href="venue.html#del-175">Rolling Stones the Snooker Hub (Delhi)</a></li>
+                <li><a href="venue.html#del-144">Rope Course India (Delhi)</a></li>
+                <li><a href="venue.html#chd-014">Royal Cue Club Pool &amp; Snooker (Tricity)</a></li>
+                <li><a href="venue.html#del-128">Royal Snooker Pool Point (Delhi)</a></li>
+            </ul>
+            <h3 class="zone" id="az-S">S</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-147">Sahil Snooker Club (Delhi)</a></li>
+                <li><a href="venue.html#del-123">Saket Sports Complex – DDA (Delhi)</a></li>
+                <li><a href="venue.html#chd-020">Sector 38 (West) Sports Complex (Tricity)</a></li>
+                <li><a href="venue.html#chd-022">Sector 43 Sports Complex (Tricity)</a></li>
+                <li><a href="venue.html#chd-004">Sector 7 Playground / Sports Complex (Tricity)</a></li>
+                <li><a href="venue.html#chd-037">Shemrock Sports Arena (Tricity)</a></li>
+                <li><a href="venue.html#del-136">Shootout Zone (Delhi)</a></li>
+                <li><a href="venue.html#del-099">Sikka And Smash Gaming Arcade (Delhi)</a></li>
+                <li><a href="venue.html#del-160">SINGLE SHOT BOWLING BAR &amp; KITCHEN (Delhi)</a></li>
+                <li><a href="venue.html#del-154">Siri Fort Sports Complex – DDA (Delhi)</a></li>
+                <li><a href="venue.html#del-166">SIX POT SNOOKER ACADEMY (Delhi)</a></li>
+                <li><a href="venue.html#del-049">Sky Gamer (Delhi)</a></li>
+                <li><a href="venue.html#del-167">SKY GAMER (V3S MALL) (Delhi)</a></li>
+                <li><a href="venue.html#del-177">SKY GAMER - CBD Shahdara (Delhi)</a></li>
+                <li><a href="venue.html#del-086">SkyJumper Amusement Park (Delhi)</a></li>
+                <li><a href="venue.html#chd-043">SkyJumper Amusement Park - Mohali (Tricity)</a></li>
+                <li><a href="venue.html#del-054">SkyJumper Trampoline &amp; Amusement Park (Delhi)</a></li>
+                <li><a href="venue.html#chd-051">SkyJumper Trampoline Park - Chandigarh (Tricity)</a></li>
+                <li><a href="venue.html#del-107">Smaaash Dwarka (Delhi)</a></li>
+                <li><a href="venue.html#del-039">Smash snooker club and cafe (Delhi)</a></li>
+                <li><a href="venue.html#chd-062">Sniper Spot Pool Snooker (Tricity)</a></li>
+                <li><a href="venue.html#del-087">SNOOK Time - The snooker center (Delhi)</a></li>
+                <li><a href="venue.html#del-093">Snookaddict snooker (Delhi)</a></li>
+                <li><a href="venue.html#del-052">Snooker ADDA &amp; Gaming Zone (Delhi)</a></li>
+                <li><a href="venue.html#del-146">Snooker Arena (Delhi)</a></li>
+                <li><a href="venue.html#del-091">SNOOKER BOSS (Delhi)</a></li>
+                <li><a href="venue.html#del-090">Snooker Club 147 (Delhi)</a></li>
+                <li><a href="venue.html#del-051">SnookerWala (Delhi)</a></li>
+                <li><a href="venue.html#del-084">Snookin Café (Delhi)</a></li>
+                <li><a href="venue.html#del-141">snookupp (Delhi)</a></li>
+                <li><a href="venue.html#chd-036">SPADA Arenas (Tricity)</a></li>
+                <li><a href="venue.html#chd-021">Sports Complex Sector 42 (Tricity)</a></li>
+                <li><a href="venue.html#chd-033">Sports Complex, Phase 7 (Tricity)</a></li>
+                <li><a href="venue.html#del-094">Star Gaming (Delhi)</a></li>
+                <li><a href="venue.html#del-063">Stopshot Snooker &amp; Café (Delhi)</a></li>
+                <li><a href="venue.html#chd-018">Strokes &amp; Verses Studio By Balpreet (Tricity)</a></li>
+                <li><a href="venue.html#del-028">Studio Pottery classes By Anisha Gupta Jain (Delhi)</a></li>
+                <li><a href="venue.html#chd-001">Sukhna Lake Boating (Tricity)</a></li>
+            </ul>
+            <h3 class="zone" id="az-T">T</h3>
+            <ul class="pills">
+                <li><a href="venue.html#chd-061">Tau Devi Lal Stadium and Sports Complex (Tricity)</a></li>
+                <li><a href="venue.html#del-149">TBR – The Ball Room (Delhi)</a></li>
+                <li><a href="venue.html#del-080">THE ALPHA CUE (Delhi)</a></li>
+                <li><a href="venue.html#chd-011">The Art Studio by Nikhar Bansal (Tricity)</a></li>
+                <li><a href="venue.html#chd-069">The Bani Club (Tricity)</a></li>
+                <li><a href="venue.html#del-180">The billiards (Delhi)</a></li>
+                <li><a href="venue.html#del-053">The Break Zone (Delhi)</a></li>
+                <li><a href="venue.html#chd-035">The Dugout Arena - Mohali (Tricity)</a></li>
+                <li><a href="venue.html#chd-054">The Dugout Arena - Zirakpur (Tricity)</a></li>
+                <li><a href="venue.html#del-060">The Game Palacio (Delhi)</a></li>
+                <li><a href="venue.html#chd-025">The Game Palacio (Tricity)</a></li>
+                <li><a href="venue.html#del-162">The Gaming Lounge (Delhi)</a></li>
+                <li><a href="venue.html#chd-055">The Grand Turf Zirakpur (Tricity)</a></li>
+                <li><a href="venue.html#del-004">The Hidden Hour Delhi (Connaught Place) - Mystery Escape Rooms (Delhi)</a></li>
+                <li><a href="venue.html#del-126">The Hidden Hour Delhi (Hauz Khas Village) - Mystery Escape Rooms (Delhi)</a></li>
+                <li><a href="venue.html#del-122">The Neon Cafe &amp; Bowl (Delhi)</a></li>
+                <li><a href="venue.html#del-072">The Pool Adda (Delhi)</a></li>
+                <li><a href="venue.html#del-112">The Pool Hub Gaming (Delhi)</a></li>
+                <li><a href="venue.html#del-113">The Spot (Snooker &amp; Pool Center) (Delhi)</a></li>
+                <li><a href="venue.html#chd-059">Tiki Taka Arena (Tricity)</a></li>
+                <li><a href="venue.html#del-118">Timezone Ambience Mall - Vasant Kunj (Delhi)</a></li>
+                <li><a href="venue.html#chd-050">Timezone Dhillon Plaza Zirakpur (Tricity)</a></li>
+                <li><a href="venue.html#del-105">Timezone Vegas Mall Delhi (Delhi)</a></li>
+                <li><a href="venue.html#del-102">Timezone – Pacific Mall Tagore Garden (Delhi)</a></li>
+                <li><a href="venue.html#del-061">Timezone — Unity One Elegante Mall (Delhi)</a></li>
+                <li><a href="venue.html#chd-066">TopSpin Club (Tricity)</a></li>
+                <li><a href="venue.html#del-024">Trick Shot Snooker &amp; Cafe (Delhi)</a></li>
+                <li><a href="venue.html#del-119">Tumble House Duplo (Delhi)</a></li>
+                <li><a href="venue.html#chd-053">Turfsquad Sports Arena TS x District Play (Tricity)</a></li>
+            </ul>
+            <h3 class="zone" id="az-U">U</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-140">UNDERGROUND VAULT (The Gaming Arena) (Delhi)</a></li>
+                <li><a href="venue.html#del-150">Used Snooker Pool Table India (Delhi)</a></li>
+            </ul>
+            <h3 class="zone" id="az-V">V</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-121">Vasant Kunj Sports Complex – DDA (Delhi)</a></li>
+                <li><a href="venue.html#del-055">Volcanic Entertainment – Virtual Island (Delhi)</a></li>
+                <li><a href="venue.html#del-178">VR Gaming Zone (Delhi)</a></li>
+                <li><a href="venue.html#del-188">VRx Gaming Zone (Delhi)</a></li>
+            </ul>
+            <h3 class="zone" id="az-W">W</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-187">WIN &amp; CHILL GAME ZONE (Delhi)</a></li>
+                <li><a href="venue.html#chd-049">WOOP Chandigarh (Tricity)</a></li>
+                <li><a href="venue.html#del-127">WX Snooker Point (Delhi)</a></li>
+            </ul>
+            <h3 class="zone" id="az-X">X</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-075">Xtreme By Tingaland (Delhi)</a></li>
+                <li><a href="venue.html#chd-044">Xtreme Warzone Paintball (Tricity)</a></li>
+            </ul>
+            <h3 class="zone" id="az-Y">Y</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-182">Yamuna Sports Complex – DDA (Delhi)</a></li>
+                <li><a href="venue.html#del-064">YELLO Play Area (Delhi)</a></li>
+                <li><a href="venue.html#del-153">Yes Minister (Delhi)</a></li>
+            </ul>
+            <h3 class="zone" id="az-Z">Z</h3>
+            <ul class="pills">
+                <li><a href="venue.html#del-083">Zoreko (Delhi)</a></li>
+                <li><a href="venue.html#del-076">Zoreko - Rajouri Garden (Delhi)</a></li>
+            </ul>
+            <h3 class="zone" id="az-0-9">0-9</h3>
+            <ul class="pills">
+                <li><a href="venue.html#chd-052">72 Mad Street (Tricity)</a></li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 LifeX - Your City, Your People, Your Next Move.</p>
+        <p>A first year college project. Please check timings and prices with the place before you go.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - LifeX</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a class="logo" href="index.html">Life<span>X</span></a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explore.html">Explore</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a class="btn lime" id="loginBtn" href="login.html">Login</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h1>Welcome to LifeX</h1>
+            <p>Login to your account or create a new one.</p>
+            <br>
+            <div class="box">
+                <p id="status">You are not logged in.</p>
+                <button class="btn lime" type="button" onclick="logOut()">Logout</button>
+            </div>
+            <div class="grid two">
+                <form class="box">
+                    <h3>Login</h3>
+                    <p>Email</p>
+                    <input type="email" id="loginEmail" placeholder="you@example.com">
+
+                    <p>Password</p>
+                    <input type="password" id="loginPass" placeholder="Your password">
+
+                    <br><br>
+                    <button class="btn" type="button" onclick="logIn()">Login</button>
+                </form>
+
+                <form class="box">
+                    <h3>Sign up</h3>
+                    <p>Your name</p>
+                    <input type="text" id="signName" placeholder="Your name">
+
+                    <p>Email</p>
+                    <input type="email" id="signEmail" placeholder="you@example.com">
+
+                    <p>Password (at least 6 characters)</p>
+                    <input type="password" id="signPass" placeholder="Choose a password">
+
+                    <br><br>
+                    <button class="btn lime" type="button" onclick="signUp()">Create account</button>
+                </form>
+            </div>
+            <p class="note">Demo login. Your name, email and password are saved only in this browser, and the password is not protected. Please do not use a real password.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 LifeX - Your City, Your People, Your Next Move.</p>
+        <p>A first year college project. Please check timings and prices with the place before you go.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

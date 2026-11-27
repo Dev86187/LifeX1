@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function data(){
+        var a=document.getElementById("n1").value;
+        var a=document.getElementById("n2").value;
+        var a=document.getElementById("n3").value;
+        var a=document.getElementById("n4").value;
+        if (a==""||b==""||c==""||c==""){
+            alert (" all feild are madatory ");
+            return false;
+        }
+       else{
+        true;
+        
+       }}
+       
+    </script>
+</head>
+<body>
+    <pre>
+    <form onsubmit="data()" action="form1.html">
+        NAME:
+        <input  type="text" id="n1"><br>
+        phonenumebr:
+        <input  type="number" i="n2"><br>
+        password:
+        <input  type="password" id="n3"><br>
+        confirm password:
+        <input  type="password" id="n4"><br>
+        <input  type="submit" value="enter data here">
+    </form>
+    </pre>
+</body>
+</html>

@@ -1,0 +1,319 @@
+/* LifeX - style.css (one file for all pages) */
+
+/* ----- whole page ----- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0a0a14;
+    color: white;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+/* ----- text ----- */
+h1 {
+    font-size: 48px;
+    line-height: 1.15;
+    margin-bottom: 16px;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    border-left: 6px solid #c6ff4d;
+    padding-left: 14px;
+}
+
+h3 {
+    font-size: 20px;
+    margin-top: 12px;
+    margin-bottom: 4px;
+}
+
+p,
+li {
+    color: #b4b4c8;
+}
+
+p a {
+    color: #c6ff4d;
+}
+
+.note {
+    font-size: 14px;
+    margin-top: 14px;
+}
+
+.zone {
+    margin-top: 30px;
+    margin-bottom: 16px;
+    color: #c6ff4d;
+}
+
+/* ----- navigation bar ----- */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 18px 30px;
+    background-color: #0f0f1f;
+    border-bottom: 1px solid #26264a;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #c6ff4d;
+}
+
+nav ul {
+    list-style-type: none;
+}
+
+nav li {
+    display: inline-block;
+    margin-left: 22px;
+}
+
+nav li a:hover {
+    color: #c6ff4d;
+}
+
+/* ----- hero (top part of the home page) ----- */
+.hero {
+    text-align: center;
+    padding: 100px 20px 80px;
+    background: linear-gradient(135deg, #3b1d7a, #0a0a14 60%);
+}
+
+.hero h1 {
+    margin-top: 16px;
+    font-size: 56px;
+}
+
+.hero h1 span {
+    color: #c6ff4d;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 0 auto 28px auto;
+    font-size: 18px;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.stats div {
+    background-color: #14142a;
+    border: 1px solid #26264a;
+    border-radius: 18px;
+    padding: 18px 34px;
+    color: #b4b4c8;
+}
+
+.stats h3 {
+    margin: 0;
+    font-size: 36px;
+    color: #c6ff4d;
+}
+
+/* ----- sections and grid ----- */
+section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 22px;
+}
+
+/* ----- box (a plain panel) and card (a panel you can click) ----- */
+.box {
+    background-color: #14142a;
+    border: 1px solid #26264a;
+    border-radius: 18px;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+.card {
+    display: block;
+    background-color: #14142a;
+    border: 1px solid #26264a;
+    border-radius: 18px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.5);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #8b5cf6;
+    box-shadow: 0 12px 28px rgba(139, 92, 246, 0.4);
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    border-radius: 18px 18px 0 0;
+}
+
+.card div {
+    padding: 18px;
+}
+
+.box img {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    margin-bottom: 16px;
+    border-radius: 14px;
+}
+
+.box ul {
+    margin-left: 22px;
+    margin-bottom: 12px;
+}
+
+/* ----- small label and buttons ----- */
+.tag {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 2px 12px;
+    font-size: 13px;
+    background-color: #2a1f4d;
+    color: #c9b6ff;
+    border-radius: 20px;
+}
+
+.btn {
+    display: inline-block;
+    margin: 8px 8px 8px 0;
+    padding: 12px 26px;
+    background-color: #8b5cf6;
+    color: white;
+    font-weight: bold;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(139, 92, 246, 0.5);
+}
+
+.lime {
+    background-color: #c6ff4d;
+    color: black;
+}
+
+.lime:hover {
+    box-shadow: 0 8px 20px rgba(198, 255, 77, 0.4);
+}
+
+/* ----- row of rounded links ----- */
+.pills {
+    list-style-type: none;
+}
+
+.pills li {
+    display: inline-block;
+    margin: 0 8px 10px 0;
+}
+
+.pills a {
+    display: block;
+    padding: 8px 18px;
+    background-color: #14142a;
+    border: 1px solid #2e2e55;
+    border-radius: 30px;
+    color: white;
+    transition: 0.3s;
+}
+
+.pills a:hover {
+    background-color: #8b5cf6;
+    border-color: #8b5cf6;
+}
+
+/* ----- forms ----- */
+form p {
+    margin-top: 16px;
+    margin-bottom: 6px;
+    color: white;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px 16px;
+    background-color: #0a0a14;
+    color: white;
+    font-size: 16px;
+    border: 1px solid #2e2e55;
+    border-radius: 12px;
+}
+
+button {
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* ----- footer ----- */
+footer {
+    margin-top: 40px;
+    padding: 30px 20px;
+    text-align: center;
+    background-color: #0f0f1f;
+    border-top: 1px solid #26264a;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+/* ----- login button in the navbar ----- */
+nav .btn {
+    margin: 0;
+    padding: 8px 20px;
+}
+
+nav .btn:hover {
+    color: black;
+}
+
+/* ----- two boxes side by side (login page) ----- */
+.two {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+/* ----- search results (hidden until you type; script.js shows them) ----- */
+#results {
+    margin-top: 14px;
+}
+
+#results li {
+    display: none;
+}
